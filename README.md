@@ -17,7 +17,7 @@ Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical 
 | [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | In development |
 | Maxxed AI | Agent workflow from prompt to reviewed pull request | Workflow working; wider autonomy planned |
 | [Open Faldon v2](https://open-faldon.org) | MMORPG project under Maxxed Technical Systems | See the site |
-| Sentt | International money-transfer fintech | CTO-level technical leadership, 2024 |
+| Sentt | International money-transfer fintech | Technical lead on a small team, 2024 |
 
 ### Kheldra
 
@@ -67,10 +67,10 @@ GPL-2.0-or-later, with tests and docs. Each README states that the code is AI-ge
 
 ### Sentt
 
-CTO-level technical leadership for an international money-transfer company, 2024.
+Technical lead on a small team at an international money-transfer company, 2024. Individual contributor with no direct reports; my role centered on technical meetings and decisions.
 
 - Oversaw how the software systems were implemented
-- Ran technical discussions and meetings with the developers and coordinated implementation decisions
+- Led technical meetings and coordinated implementation decisions with the team
 - Worked through international licensing requirements and country-specific regulatory permissions
 - Reviewed KYC requirements and allowances across jurisdictions, and worked to keep the technical implementation aligned with them
 
