@@ -6,3 +6,4 @@ const Names = (() => {
   function alias(seed) { const [a, b] = hash(String(seed).toLowerCase()); return ADJ[a % ADJ.length] + " " + NOUN[b % NOUN.length]; }
   return { alias, size: ADJ.length * NOUN.length };
 })();
+if (typeof module !== "undefined") module.exports = Names;

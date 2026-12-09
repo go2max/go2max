@@ -1,4 +1,4 @@
-name: Sign the book
+name: Sign the book and check in
 on:
   issues:
     types: [opened]
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   sign:
-    if: startsWith(github.event.issue.title, 'sign|')
+    if: startsWith(github.event.issue.title, 'sign|') || github.event.issue.title == 'checkin'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

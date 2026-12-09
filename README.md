@@ -91,7 +91,7 @@ I write code and I also direct implementation. Most production work is in privat
 
 ## Play and learn
 
-A terminal that teaches the command line and how real systems are built, plus five small games with a signed guestbook (your GitHub username is the signature). No analytics or tracking.
+A terminal that teaches the command line and how real systems are built, plus five small games with a signed guestbook (your GitHub username is the signature). No analytics or tracking. Counts come only from signatures and opt-in check-ins, which are public GitHub issues counted by a bot in this repository (see the stats tab).
 
 <p align="center">
 <a href="https://go2max.github.io/go2max/#terminal"><b>terminal</b></a> ·
