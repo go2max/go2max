@@ -1,1 +1,34 @@
-{ "plays": 0, "players": [], "games": { "hack": {"plays":0,"top":[]}, "snake": {"plays":0,"top":[]}, "hunt": {"plays":0,"top":[]}, "binary": {"plays":0,"top":[]}, "sequence": {"plays":0,"top":[]} } }
+{
+ "plays": 1,
+ "players": [
+  "go2max"
+ ],
+ "games": {
+  "hack": {
+   "plays": 0,
+   "top": []
+  },
+  "snake": {
+   "plays": 0,
+   "top": []
+  },
+  "hunt": {
+   "plays": 1,
+   "top": [
+    {
+     "handle": "go2max",
+     "score": 22,
+     "date": "2026-12-09"
+    }
+   ]
+  },
+  "binary": {
+   "plays": 0,
+   "top": []
+  },
+  "sequence": {
+   "plays": 0,
+   "top": []
+  }
+ }
+}
