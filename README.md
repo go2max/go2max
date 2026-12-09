@@ -1,72 +1,81 @@
-<h1 align="center">Max Uland</h1>
-<p align="center"><b>Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a></b><br>
-Architect of complex systems · Technical leader · Builder of AI engineering agents</p>
+<p align="center"><img src="assets/terminal.svg" alt="max@maxxed terminal: whoami, projects, stack" width="820"></p>
+
 <p align="center">
-<a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> ·
+<a href="https://www.linkedin.com/in/maxuland/">linkedin</a> ·
 <a href="https://maxuland.com">maxuland.com</a> ·
-<a href="mailto:Max.uland1337@gmail.com">Email</a> ·
+<a href="mailto:Max.uland1337@gmail.com">email</a> ·
 Sacramento, CA
 </p>
 
----
+<p align="center"><img src="assets/stats.svg" alt="GitHub contributions in the last year" width="820"></p>
 
-## 🏆 Trophy case
+## `$ ls ~/projects`
 
-| | |
-|---|---|
-| **<!--CONTRIB-->27,552<!--/CONTRIB-->** | GitHub contributions in the past year, updated daily from my [public profile](https://github.com/go2max) |
-| **A live MMORPG** | [Kheldra](https://kheldra.com): an original persistent browser world, playable today in pre-alpha |
-| **A SaaS platform** | [BayLineUp](https://baylineup.com): connecting local businesses through shared tools |
-| **An AI engineering agent** | Prompt in, merged pull request out (details below) |
-| **CTO-level fintech work** | Led technical direction for an international money-transfer company, 2024 |
+```
+kheldra/       persistent browser MMORPG          -> kheldra.com
+baylineup/     SaaS for connected local business  -> baylineup.com
+maxxed-ai/     autonomous engineering agent       -> (private)
+open-faldon/   MMORPG modernization               -> open-faldon.org
+sentt/         international money transfer       -> CTO-level, 2024
+```
 
----
+## `$ cat kheldra.md`
 
-## 🎮 Kheldra: [kheldra.com](https://kheldra.com)
+An original persistent browser MMORPG. No install, playable now in pre-alpha. I build the server and the world.
 
-An original, persistent browser MMORPG with no install. It is playable now, and I'm building both the server and the world.
+```
+[x] classless progression - any player learns any skill
+[x] melee / archery / magic, hunting, taming, mounts
+[x] farming, construction, crafting, player commerce
+[x] guilds, maze runs, housing, quests
+[x] no seasonal wipes, no pay-to-win
+```
 
-- Classless progression: any player can learn any skill
-- Melee, archery and magic; hunting, taming, summons and mounts
-- Farming, construction, crafting and player-run commerce
-- Guilds, maze runs, housing and quests
-- Persistent characters with **no seasonal wipes** and **no pay-to-win**
+[play](https://play.kheldra.com/play) · [site](https://kheldra.com) · [patch notes](https://kheldra.com/site/patch-notes.html) · [server status](https://kheldra.com/site/status.html)
 
-[Play now](https://play.kheldra.com/play) · [Patch notes](https://kheldra.com/site/patch-notes.html) · [Server status](https://kheldra.com/site/status.html)
+## `$ cat baylineup.md`
 
-## 🏪 BayLineUp: [baylineup.com](https://baylineup.com)
+SaaS where local businesses run operations and connect through shared tools like sale boards.
 
-A SaaS ecosystem where local businesses manage operations and connect through shared features such as sale boards.
+```
+[x] multi-business architecture, workflow automation
+[x] AI email agents (Resend): enrichment, eligibility,
+    suppression + bounce handling, dedupe, send controls
+[x] API integrations + OAuth
+```
 
-- Multi-business platform architecture and workflow automation
-- AI email agents on Resend: contact enrichment, eligibility checks, suppression and bounce handling, dedupe and send controls
-- API integrations and OAuth
+[baylineup.com](https://baylineup.com)
 
-## 🤖 Maxxed AI: autonomous engineering
+## `$ ./maxxed-ai --run`
 
-A web app where I type a prompt and an agent takes it from request to merged code:
+A web app: type a prompt, an agent does the rest.
 
-**scope → assign → code → review → open PR → merge on approval**
+```
+prompt -> scope -> assign -> code -> review -> PR -> merge (on my approval)
+```
 
-I stay in control of the merge button. The agent does the legwork, and the work runs in parallel.
+Work runs in parallel. I keep my hand on the merge button.
 
----
+## `$ cat open-faldon.md`
 
-## 💼 Sentt: international fintech (2024)
+Working with the game's owner on modernizing an established MMORPG: architecture, game systems, server infrastructure, hosting.
 
-CTO-level technical leadership of a team of six over eight months. I directed implementation, coordinated developers, and worked through the licensing, KYC and country-specific rules needed to enable international money transfers.
+[open-faldon.org](https://open-faldon.org)
 
----
+## `$ git log sentt`
 
-## 🛠️ Stack
+```
+2024 | 8 months | team of 6 | CTO-level technical leadership
+     | directed implementation, coordinated developers,
+     | worked the licensing + KYC rules for international money transfers
+```
 
-**I write:** SQL · C · Java · JavaScript · Python
-**I direct and architect:** full-stack web, multiplayer servers, SaaS, AI-agent systems
+## `$ echo $STACK`
 
-## 🔭 Focus areas
+```
+writes:     SQL  C  Java  JavaScript  Python
+directs:    full-stack web, multiplayer servers, SaaS, AI-agent systems
+focus:      architecture, technical leadership, autonomous dev, fintech compliance
+```
 
-Software architecture · technical leadership · AI-assisted and autonomous development · multiplayer server design · SaaS and business automation · fintech compliance
-
----
-
-*Most production work lives in private repositories. Public code is a small slice of what I ship.*
+<sub>Most production work lives in private repositories. Public code is a small slice of what I ship.</sub>

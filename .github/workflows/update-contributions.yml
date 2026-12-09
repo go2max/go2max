@@ -15,11 +15,12 @@ jobs:
           html=$(curl -fsSL "https://github.com/users/go2max/contributions")
           count=$(echo "$html" | tr -s ' \n' ' ' | grep -oE '[0-9][0-9,]* contributions in (the last year|[0-9]{4})' | head -1 | grep -oE '^[0-9][0-9,]*')
           if [ -z "$count" ]; then echo "count not found; leaving README unchanged"; exit 0; fi
-          sed -i -E "s#<!--CONTRIB-->[^<]*<!--/CONTRIB-->#<!--CONTRIB-->${count}<!--/CONTRIB-->#g" README.md
+          curx=$((22 + ${#count} * 34 + 8))
+          sed "s/{{COUNT}}/${count}/;s/{{CURX}}/${curx}/" assets/stats.template.svg > assets/stats.svg
       - name: Commit if changed
         run: |
-          git diff --quiet && exit 0
+          git diff --quiet -- assets/stats.svg && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -am "Update contribution count"
+          git commit -a -m "Update contribution count"
           git push

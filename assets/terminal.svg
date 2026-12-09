@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="300" viewBox="0 0 820 300" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace" font-size="16">
+<style>
+.l{opacity:0;animation:show .01s forwards}
+.c{fill:#3fb950}.d{fill:#8b949e}.w{fill:#e6edf3}.y{fill:#d29922}
+@keyframes show{to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+.cur{animation:blink 1s step-end infinite}
+</style>
+<rect width="820" height="300" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect width="820" height="34" rx="10" fill="#161b22"/><rect y="24" width="820" height="10" fill="#161b22"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f56"/><circle cx="40" cy="17" r="6" fill="#ffbd2e"/><circle cx="60" cy="17" r="6" fill="#27c93f"/>
+<text x="410" y="22" text-anchor="middle" class="d" font-size="13">max@maxxed: ~</text>
+<g class="l" style="animation-delay:.4s"><text x="22" y="66"><tspan class="c">max@maxxed</tspan><tspan class="d">:</tspan><tspan class="y">~</tspan><tspan class="d">$ </tspan><tspan class="w">whoami</tspan></text></g>
+<g class="l" style="animation-delay:1.2s"><text x="22" y="90" class="w">Max Uland // founder, Maxxed Technical Systems</text></g>
+<g class="l" style="animation-delay:2s"><text x="22" y="124"><tspan class="c">max@maxxed</tspan><tspan class="d">:</tspan><tspan class="y">~</tspan><tspan class="d">$ </tspan><tspan class="w">ls projects/</tspan></text></g>
+<g class="l" style="animation-delay:2.8s"><text x="22" y="148" class="w">kheldra/   baylineup/   maxxed-ai/   open-faldon/   sentt/</text></g>
+<g class="l" style="animation-delay:3.6s"><text x="22" y="182"><tspan class="c">max@maxxed</tspan><tspan class="d">:</tspan><tspan class="y">~</tspan><tspan class="d">$ </tspan><tspan class="w">echo $STACK</tspan></text></g>
+<g class="l" style="animation-delay:4.4s"><text x="22" y="206" class="w">sql  c  java  javascript  python</text></g>
+<g class="l" style="animation-delay:5.2s"><text x="22" y="240"><tspan class="c">max@maxxed</tspan><tspan class="d">:</tspan><tspan class="y">~</tspan><tspan class="d">$ </tspan><tspan class="w">cat mission.txt</tspan></text></g>
+<g class="l" style="animation-delay:6s"><text x="22" y="264" class="c">architect systems. lead builds. ship agents.</text><rect class="cur" x="448" y="250" width="10" height="17" fill="#3fb950"/></g>
+</svg>
