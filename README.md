@@ -1,4 +1,3 @@
-<p align="center"><img src="assets/headshot.jpg" alt="Max Uland" width="120"></p>
 <h1 align="center">Max Uland</h1>
 <p align="center">Technical founder and software architect. AI systems, SaaS, fintech, multiplayer games. I turn complex ideas into working software.</p>
 <p align="center"><a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> · <a href="https://maxuland.com">maxuland.com</a> · <a href="https://maxuland.com/contact/">Contact</a> · <a href="https://maxuland.com/resume/">Resume</a><br>
