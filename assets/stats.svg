@@ -2,7 +2,7 @@
 <style>@keyframes blink{50%{opacity:0}}.cur{animation:blink 1s step-end infinite}</style>
 <rect width="820" height="150" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="34" font-size="15"><tspan fill="#3fb950">max@maxxed</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#d29922">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./contributions --last-year</tspan></text>
-<text x="22" y="98" font-size="56" font-weight="bold" fill="#3fb950">27,586</text>
+<text x="22" y="98" font-size="56" font-weight="bold" fill="#3fb950">27,595</text>
 <rect class="cur" x="234" y="58" width="22" height="46" fill="#3fb950"/>
 <text x="22" y="130" font-size="13" fill="#8b949e">source: github.com/go2max (public profile) · refreshed daily by GitHub Actions</text>
 </svg>
