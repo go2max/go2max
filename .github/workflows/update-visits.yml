@@ -1,0 +1,27 @@
+name: Update visit counts
+on:
+  schedule:
+    - cron: "0 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
+jobs:
+  pulse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: node scripts/pulse.js
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- docs/data/pulse.json assets/leaderboard.svg && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/pulse.json assets/leaderboard.svg
+          git commit -m "Update visit counts"
+          git pull --rebase origin main
+          git push origin HEAD:main

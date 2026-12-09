@@ -7,13 +7,14 @@ const rules = JSON.parse(fs.readFileSync("docs/data/games.json", "utf8"));
 const readJson = (p, d) => (fs.existsSync(p) ? JSON.parse(fs.readFileSync(p, "utf8")) : d);
 const today = () => new Date().toISOString().slice(0, 10);
 
-function renderSvg(data, vis) {
+function renderSvg(data, vis, pulse) {
   vis = vis || { checkins: 0, visitors: {} };
+  const pv = pulse && pulse.totals ? ` · ${pulse.totals.visitors} anonymous visitor${pulse.totals.visitors === 1 ? "" : "s"}` : "";
   const ids = Object.keys(rules), W = 820, colW = W / ids.length;
   let s = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="230" viewBox="0 0 ${W} 230" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
 <rect width="${W}" height="230" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="32" font-size="15"><tspan fill="#3fb950">max@maxxed</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#d29922">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat guestbook.log</tspan></text>
-<text x="22" y="58" font-size="13" fill="#8b949e">${data.plays} signature${data.plays === 1 ? "" : "s"} · ${data.players.length} player${data.players.length === 1 ? "" : "s"} · ${vis.checkins} check-in${vis.checkins === 1 ? "" : "s"} · ${Object.keys(vis.visitors).length} visitor${Object.keys(vis.visitors).length === 1 ? "" : "s"}</text>\n`;
+<text x="22" y="58" font-size="13" fill="#8b949e">${data.plays} signature${data.plays === 1 ? "" : "s"} · ${data.players.length} player${data.players.length === 1 ? "" : "s"} · ${vis.checkins} check-in${vis.checkins === 1 ? "" : "s"} · ${Object.keys(vis.visitors).length} visitor${Object.keys(vis.visitors).length === 1 ? "" : "s"}${pv}</text>\n`;
   ids.forEach((id, i) => {
     const x = 22 + i * colW, top = data.games[id].top.slice(0, 5);
     s += `<text x="${x}" y="92" font-size="13" fill="#3fb950" font-weight="bold">${rules[id].name.slice(0, 18)}</text>\n`;
@@ -28,7 +29,7 @@ function bump(kind) {
   v = typeof v === "number" ? { sign: v, checkin: 0 } : v || { sign: 0, checkin: 0 };
   v[kind] += 1; h.days[d] = v; fs.writeFileSync(HIST, JSON.stringify(h) + "\n");
 }
-function writeSvg() { fs.writeFileSync("assets/leaderboard.svg", renderSvg(readJson(BOARD), readJson(VIS, { checkins: 0, visitors: {}, recent: [] }))); }
+function writeSvg() { fs.writeFileSync("assets/leaderboard.svg", renderSvg(readJson(BOARD), readJson(VIS, { checkins: 0, visitors: {}, recent: [] }), readJson("docs/data/pulse.json", null))); }
 
 function checkin(handle) {
   const vis = readJson(VIS, { checkins: 0, visitors: {}, recent: [] }), key = handle.toLowerCase(), rec = vis.visitors[key], alias = Names.alias(handle), d = today();
