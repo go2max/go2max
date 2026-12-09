@@ -17,6 +17,7 @@
   <section id="pane-terminal" class="pane" role="tabpanel">
     <div id="term" aria-live="polite"></div>
   </section>
+  <section id="pane-stats" class="pane" role="tabpanel" hidden><div id="stats-root"></div></section>
   <section id="pane-game" class="pane" role="tabpanel" hidden>
     <h1 id="gtitle"></h1>
     <p id="gblurb" class="d"></p>
@@ -31,8 +32,10 @@
 <footer class="d">
   <span id="totals">loading guestbook…</span> ·
   <a href="https://maxuland.com">maxuland.com</a> · <a href="https://github.com/go2max">github.com/go2max</a> ·
-  scores are signed with your GitHub handle and checked against per-game limits (honor system, no cheating please)
+  scores are signed with your GitHub handle and checked against per-game limits (honor system, no cheating please).<br>Privacy: visits are counted with a random ID kept in your browser (no IP, account or cookie stored by me; Do Not Track is respected). Counter requests go to a free third-party counter service, which sees your IP like any website would. <a href="#stats">Opt out on the stats tab</a>.
 </footer>
+<script src="names.js"></script>
+<script src="stats.js"></script>
 <script src="games.js"></script>
 <script src="terminal.js"></script>
 <script src="app.js"></script>

@@ -1,5 +1,5 @@
 const REPO = "go2max/go2max";
-const TABS = ["terminal", "hack", "snake", "hunt", "binary", "sequence"];
+const TABS = ["terminal", "hack", "snake", "hunt", "binary", "sequence", "stats"];
 let rules = {}, board = null, stopGame = null, cur = null;
 const $ = s => document.querySelector(s);
 
@@ -53,8 +53,8 @@ function route() {
   if (stopGame) { stopGame(); stopGame = null; }
   cur = t;
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.t === t));
-  $("#pane-terminal").hidden = t !== "terminal"; $("#pane-game").hidden = t === "terminal";
-  if (t === "terminal") typeof Term !== "undefined" && Term.focus(); else openGame(t);
+  $("#pane-terminal").hidden = t !== "terminal"; $("#pane-stats").hidden = t !== "stats"; $("#pane-game").hidden = t === "terminal" || t === "stats";
+  if (t === "terminal") typeof Term !== "undefined" && Term.focus(); else if (t === "stats") Stats.render($("#stats-root")); else openGame(t);
 }
 
 async function load() {
@@ -70,3 +70,4 @@ async function load() {
 renderTabs(); window.addEventListener("hashchange", route);
 load().then(route);
 route();
+Stats.track().then(r => { if (r === "counted" && cur === "stats") Stats.render($("#stats-root")); });

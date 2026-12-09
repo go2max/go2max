@@ -27,10 +27,15 @@ Five mini-games and a learn-to-use-Linux terminal, all in your browser. Beat the
 <a href="https://go2max.github.io/go2max/#snake"><b>[ snake ]</b></a> ·
 <a href="https://go2max.github.io/go2max/#hunt"><b>[ hunt ]</b></a> ·
 <a href="https://go2max.github.io/go2max/#binary"><b>[ binary ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#sequence"><b>[ sequence ]</b></a>
+<a href="https://go2max.github.io/go2max/#sequence"><b>[ sequence ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#stats"><b>[ stats ]</b></a>
 </p>
 
 <p align="center"><img src="assets/leaderboard.svg" alt="Guestbook: top players per game" width="820"></p>
+
+<p align="center"><a href="https://go2max.github.io/go2max/#stats"><img src="assets/visitors.svg" alt="Anonymous visitor stats: visits, unique visitors, return rate" width="820"></a></p>
+
+Visit stats are anonymous: a random ID in your browser, no IP addresses or accounts. In the [terminal](https://go2max.github.io/go2max/#terminal), type `login` to get a friendly public name.
 
 ## `$ learn`
 

@@ -34,8 +34,11 @@ const Term = (() => {
     ["Which git command saves a snapshot of staged changes? (two words)", ["git commit", "commit"]]
   ];
   const root = JSON.parse(JSON.stringify(FILES));
-  let cwd = [], history = [], hi = 0, quiz = null, el, out, input, promptEl, ready = false;
+  let cwd = [], history = [], hi = 0, quiz = null, login = null, el, out, input, promptEl, ready = false;
 
+  const ls_ = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } }, set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} }, del: k => { try { localStorage.removeItem(k); } catch (e) {} } };
+  const user = () => ls_.get("handle") || "guest";
+  const sig = h => `username = ${h}. Public = ${Names.alias(h)}`;
   const isDir = n => n && typeof n === "object";
   function walk(parts) { let n = root; for (const p of parts) { if (!isDir(n) || !(p in n)) return undefined; n = n[p]; } return n; }
   function resolve(path) {
@@ -57,9 +60,9 @@ const Term = (() => {
   function numFlag(args) { const i = args.indexOf("-n"); if (i >= 0) { const v = args[i + 1]; args.splice(i, 2); return parseInt(v, 10) || 10; } return 10; }
 
   const CMDS = {
-    help: () => "commands:\n  learn [n]   lessons (start here)    quiz       test yourself\n  projects    see my work             play [game] open a game tab\n  scores      leaderboard             neofetch   about me\n  ls cd pwd cat head tail grep find wc sort uniq echo mkdir touch rm man history clear\ntip: Tab completes, Up/Down browse history, pipes work (cat a | grep b).",
+    help: () => "commands:\n  login       get your public name  logout     sign out\n  learn [n]   lessons (start here)    quiz       test yourself\n  projects    see my work             play [game] open a game tab\n  scores      leaderboard             neofetch   about me\n  ls cd pwd cat head tail grep find wc sort uniq echo mkdir touch rm man history clear\ntip: Tab completes, Up/Down browse history, pipes work (cat a | grep b).",
     pwd: () => dirStr().replace("~", "/home/guest"),
-    whoami: () => "guest",
+    whoami: () => (ls_.get("handle") ? sig(ls_.get("handle")) : "guest (type login to get a public name)"),
     date: () => new Date().toString(),
     clear: () => { out.innerHTML = ""; return ""; },
     history: () => history.map((h, i) => `${String(i + 1).padStart(4)}  ${h}`).join("\n"),
@@ -117,10 +120,22 @@ const Term = (() => {
       return s;
     },
     play(args) { const g = ["hack", "snake", "hunt", "binary", "sequence"]; if (!args[0]) return "games: " + g.join(", ") + "\nusage: play snake"; if (!g.includes(args[0])) throw `no such game: ${args[0]}`; location.hash = args[0]; return `launching ${args[0]}…`; },
+    login(args) {
+      if (args.length > 1) throw "usage: login <github-username> (one word)";
+      if (args[0]) return doLogin(args[0]);
+      login = true; return "Enter your GitHub username (letters, numbers, hyphens). It stays in your browser. Blank = cancel.";
+    },
+    logout() { ls_.del("handle"); return "signed out. you are guest again."; },
+    stats() { const l = window.Stats && Stats.me(); return l && l.id ? `you: ${l.alias}, visit #${l.count}\nopen the stats tab for charts` : "open the stats tab for charts"; },
     sudo: () => "guest is not in the sudoers file. This incident will be reported. (to nobody; it's a sandbox)",
     exit: () => "there is no escape. (try the tabs above)"
   };
 
+  function doLogin(h) {
+    if (!/^[A-Za-z0-9-]{1,39}$/.test(h)) throw "that doesn't look like a GitHub username (letters, numbers, hyphens, max 39).";
+    ls_.set("handle", h);
+    return `printf "${sig(h)}"\n${sig(h)}\nwelcome, ${h}. your public name is "${Names.alias(h)}".`;
+  }
   function runOne(seg, stdin) {
     const toks = tokenize(seg); if (!toks.length) return stdin === null ? "" : stdin;
     let redir = null, mode = ">";
@@ -138,9 +153,14 @@ const Term = (() => {
   }
 
   function print(text, cls) { const d = document.createElement("div"); if (cls) d.className = cls; d.textContent = text; out.appendChild(d); el.scrollTop = el.scrollHeight; }
-  function setPrompt() { promptEl.textContent = quiz ? "quiz>" : `guest@maxxed:${dirStr()}$`; }
+  function setPrompt() { promptEl.textContent = login ? "github username:" : quiz ? "quiz>" : `${user()}@maxxed:${dirStr()}$`; }
   function submit(line) {
-    print(`${quiz ? "quiz>" : "guest@maxxed:" + dirStr() + "$"} ${line}`, "d");
+    print(`${login ? "github username:" : quiz ? "quiz>" : user() + "@maxxed:" + dirStr() + "$"} ${line}`, "d");
+    if (login) {
+      login = null; const h = line.trim();
+      if (h) { try { print(doLogin(h), "g"); } catch (e) { print(String(e), "r"); } } else print("cancelled");
+      setPrompt(); return;
+    }
     if (quiz) {
       const q = QUIZ[quiz.i], ok = q[1].includes(line.trim().toLowerCase());
       if (ok) quiz.ok++; print(ok ? "correct" : `not quite. answer: ${q[1][0]}`, ok ? "g" : "r");
@@ -162,7 +182,7 @@ const Term = (() => {
     el = document.getElementById("term");
     el.innerHTML = `<div id="out"></div><div class="row"><span class="g" id="pr"></span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="terminal input"></div>`;
     out = el.querySelector("#out"); input = el.querySelector("#cmd"); promptEl = el.querySelector("#pr");
-    print("max@maxxed: welcome, guest.\nThis is a safe, virtual terminal. Nothing here touches your machine.\n\nnew to the command line? type: learn\nwant a challenge? type: play\nlost? type: help\n", "g");
+    print("max@maxxed: welcome, guest.\nThis is a safe, virtual terminal. Nothing here touches your machine.\n\nnew to the command line? type: learn\nwant a challenge? type: play\nlost? type: help\nwant a public name? type: login\n", "g");
     setPrompt();
     input.addEventListener("keydown", e => {
       if (e.key === "Enter") { const v = input.value; input.value = ""; submit(v); }
