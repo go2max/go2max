@@ -3,15 +3,26 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>max@maxxed: ~ (terminal, games, lessons)</title>
-<meta name="description" content="Max Uland's terminal: learn Linux and dev fundamentals, play five mini-games, and sign the guestbook.">
+<title>Learn the Linux Command Line in Your Browser | Max Uland</title>
+<meta name="description" content="A free browser terminal with 17 lessons on the Linux command line, git and debugging, plus five small games and a guestbook. By Max Uland, software architect.">
+<link rel="canonical" href="https://go2max.github.io/go2max/">
+<meta name="author" content="Max Uland">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Learn the Linux Command Line in Your Browser | Max Uland">
+<meta property="og:description" content="17 short lessons, a quiz and five games, all in a safe virtual terminal. Built by software architect Max Uland.">
+<meta property="og:url" content="https://go2max.github.io/go2max/">
+<meta property="og:image" content="https://go2max.github.io/go2max/social-preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0d1117">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Max Uland: terminal, lessons and games","url":"https://go2max.github.io/go2max/","author":{"@type":"Person","name":"Max Uland","jobTitle":"Technical founder and software architect","url":"https://maxuland.com","sameAs":["https://github.com/go2max","https://www.linkedin.com/in/maxuland/"],"address":{"@type":"PostalAddress","addressLocality":"Sacramento","addressRegion":"CA"}}}</script>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
+  <a class="back" href="https://github.com/go2max" title="Back to my GitHub profile">&larr; go2max</a>
   <div class="brand"><span class="g">max@maxxed</span><span class="d">:</span><span class="y">~</span><span class="d">$</span> <span class="w">./play</span></div>
   <nav id="tabs" role="tablist"></nav>
-  <a class="d small" href="https://maxuland.com/contact/" style="margin-left:auto">hire me (part-time / retainer) &rarr;</a>
+  <a class="hire" href="https://maxuland.com/contact/">Hire me: part-time and retainer &rarr;</a>
 </header>
 <main>
   <section id="pane-terminal" class="pane" role="tabpanel">
@@ -29,10 +40,16 @@
     <div id="board"></div>
   </section>
 </main>
+<section class="about">
+  <h2>About this page</h2>
+  <p>This is a safe, virtual Linux terminal for learning the command line. Nothing here touches your computer. Type <b>learn</b> to start 17 short lessons: navigating files, searching with grep, pipes, git, reading errors, and how to design, debug and run real systems. Type <b>quiz</b> to test yourself.</p>
+  <p>The five games (hack, snake, hunt, binary, sequence) use seeded rounds, so every round is different. Sign the guestbook with your GitHub username and your score joins the leaderboard.</p>
+  <p>I am Max Uland, a software architect and technical founder in Sacramento, CA. I build AI systems, SaaS products and multiplayer game servers, and I take part-time and retainer work. <a href="https://github.com/go2max">GitHub profile</a> &middot; <a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> &middot; <a href="https://maxuland.com/contact/">contact</a>.</p>
+</section>
 <footer class="d">
-  <span id="totals">loading guestbook…</span> ·
-  <a href="https://maxuland.com">maxuland.com</a> · <a href="https://github.com/go2max">github.com/go2max</a> ·
-  scores are signed with your GitHub handle and checked against per-game limits (honor system, no cheating please).<br>Anonymous visit counter: a random browser id, hashed on my own server, no IP, cookie or account stored by the code (Do Not Track is honored). Signatures and check-ins are opt-in public GitHub issues. Your GitHub username, if you use <b>login</b>, stays in your browser.
+  <p><span id="totals">loading guestbook&hellip;</span> &middot; <a href="https://maxuland.com">maxuland.com</a> &middot; <a href="https://github.com/go2max">github.com/go2max</a></p>
+  <p>Scores are signed with your GitHub handle and checked against per-game limits. It runs on the honor system.</p>
+  <p>Visit counts are anonymous: a random browser id, hashed on my own server, with no IP, cookie or account stored by my code. Do Not Track is honored. Signatures and check-ins are opt-in public GitHub issues. If you use <b>login</b>, your username stays in your browser.</p>
 </footer>
 <script src="names.js"></script>
 <script src="stats.js"></script>
