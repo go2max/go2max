@@ -48,10 +48,23 @@ function openGame(id) {
   };
 }
 
+// Anonymous visit counter (own Neon Function). Sends a random browser id and the section. Skipped when Do Not Track is on.
+window.VISITS_URL = "https://br-tiny-smoke-bey9hm2s-visits.compute.c-9.us-east-2.aws.neon.tech";
+function ping(section) {
+  try {
+    if (navigator.doNotTrack === "1" || !window.VISITS_URL) return;
+    const seen = JSON.parse(sessionStorage.getItem("pinged") || "[]"); if (seen.includes(section)) return;
+    let id = localStorage.getItem("vid");
+    if (!id) { id = Array.from(crypto.getRandomValues(new Uint8Array(12))).map(b => b.toString(36).padStart(2, "0")).join("").slice(0, 24); localStorage.setItem("vid", id); }
+    seen.push(section); sessionStorage.setItem("pinged", JSON.stringify(seen));
+    fetch(window.VISITS_URL + "/hit", { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify({ id, section }), keepalive: true }).catch(() => {});
+  } catch (e) {}
+}
+
 function route() {
   const t = TABS.includes(location.hash.slice(1)) ? location.hash.slice(1) : "terminal";
   if (stopGame) { stopGame(); stopGame = null; }
-  cur = t;
+  cur = t; ping(t);
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.t === t));
   $("#pane-terminal").hidden = t !== "terminal"; $("#pane-stats").hidden = t !== "stats"; $("#pane-game").hidden = t === "terminal" || t === "stats";
   if (t === "terminal") typeof Term !== "undefined" && Term.focus(); else if (t === "stats") Stats.render($("#stats-root")); else openGame(t);
