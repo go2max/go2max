@@ -37,11 +37,18 @@ GAMES.snake = {
     const N = 20, C = 16;
     box.innerHTML = `<div class="hud"><span>coins <b data-s>0</b></span></div>
 <canvas width="${N * C}" height="${N * C}" class="cv"></canvas>
+<div class="ctl d small">controls: <button class="btn" data-ctl type="button" aria-pressed="false"></button></div>
 <div class="dpad" aria-label="direction pad"><span></span><button class="btn" data-d="U" aria-label="up">&#9650;</button><span></span><button class="btn" data-d="L" aria-label="left">&#9664;</button><span></span><button class="btn" data-d="R" aria-label="right">&#9654;</button><span></span><button class="btn" data-d="D" aria-label="down">&#9660;</button><span></span></div>`;
     const cv = box.querySelector("canvas"), cx = cv.getContext("2d");
     let snake = [{ x: 10, y: 10 }, { x: 9, y: 10 }, { x: 8, y: 10 }], dir = { x: 1, y: 0 }, q = dir, food = null, score = 0, fx = [], raf = 0, alive = true;
     const place = () => { do food = { x: rnd(N), y: rnd(N) }; while (snake.some(s => s.x === food.x && s.y === food.y)); };
     place();
+    // Controls toggle: arrows/WASD/swipe always work; the on-screen d-pad can be shown or hidden.
+    const pad = box.querySelector(".dpad"), ctl = box.querySelector("[data-ctl]");
+    let usePad; try { const v = localStorage.getItem("snake_pad"); usePad = v === null ? matchMedia("(pointer:coarse)").matches : v === "1"; } catch (e) { usePad = false; }
+    const showCtl = () => { pad.hidden = !usePad; ctl.textContent = usePad ? "d-pad (tap to switch to arrows)" : "arrows / swipe (tap to switch to d-pad)"; ctl.setAttribute("aria-pressed", usePad); };
+    ctl.onclick = () => { usePad = !usePad; try { localStorage.setItem("snake_pad", usePad ? "1" : "0"); } catch (e) {} showCtl(); };
+    showCtl();
     const set = d => { const m = { L: [-1, 0], R: [1, 0], U: [0, -1], D: [0, 1] }[d]; if (m && !(m[0] === -dir.x && m[1] === -dir.y)) q = { x: m[0], y: m[1] }; };
     const key = e => { const k = { ArrowLeft: "L", a: "L", ArrowRight: "R", d: "R", ArrowUp: "U", w: "U", ArrowDown: "D", s: "D" }[e.key]; if (k) { e.preventDefault(); set(k); } };
     document.addEventListener("keydown", key);

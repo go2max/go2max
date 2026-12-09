@@ -28,6 +28,17 @@ Five mini-games and a learn-to-use-Linux terminal, all in your browser. Beat the
 
 New to code? Open the [terminal](https://go2max.github.io/go2max/#terminal) and type `learn`. Nine short lessons: the shell, grep and pipes, git, reading errors, thinking in systems, and working with AI agents. It is a safe virtual shell, so you cannot break anything.
 
+## `$ ls ~/live`
+
+```
+techmaxxed.com          Maxxed Technical Systems: apps, WordPress products, support
+bunchsigning.com        A. Bunch Mobile Notary
+maxxedpix.com           Maxxed Pix: photography
+norcalcashforcars.com   NorCal Cash for Cars
+```
+
+[techmaxxed.com](https://techmaxxed.com) · [bunchsigning.com](https://bunchsigning.com) · [maxxedpix.com](https://maxxedpix.com) · [norcalcashforcars.com](https://norcalcashforcars.com) · [full portfolio and resume](https://maxuland.com)
+
 ## `$ ls ~/projects`
 
 ```

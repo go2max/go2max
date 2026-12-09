@@ -67,3 +67,6 @@ html{-webkit-text-size-adjust:100%}
   footer{padding:10px}
 }
 @media(max-width:360px){.cell{width:60px;height:60px}.pad{width:80px;height:80px}.bit{width:34px}}
+
+.dpad[hidden]{display:none}
+.ctl{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap}
