@@ -1,7 +1,7 @@
 <h1 align="center">Max Uland</h1>
 <p align="center">Technical founder and software architect. AI systems, SaaS, fintech, multiplayer games. I turn complex ideas into working software.</p>
 <p align="center"><a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> · <a href="https://maxuland.com">maxuland.com</a> · <a href="https://maxuland.com/contact/">Contact</a> · <a href="https://maxuland.com/resume/">Resume</a> · <a href="https://go2max.github.io/go2max/"><b>Try the terminal</b></a><br>
-Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a>. Sacramento, CA. Open to part-time roles and retainer work.</p>
+Founder, Maxxed Technical Systems. Sacramento, CA. Open to part-time roles and retainer work.</p>
 
 <p align="center"><img src="assets/terminal.svg" alt="Terminal: whoami, projects, stack" width="820"></p>
 
@@ -26,7 +26,7 @@ Message me on [LinkedIn](https://www.linkedin.com/in/maxuland/) or use the [cont
 | --- | --- | --- |
 | Maxxed AI | Agent workflow from prompt to reviewed pull request | Workflow working; wider autonomy planned |
 | [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | In development |
-| [Open Faldon v2](https://open-faldon.org) | MMORPG project under Maxxed Technical Systems | See the site |
+| [Open Faldon v2](https://open-faldon.org) | MMORPG project | See the site |
 | [Kheldra](https://kheldra.com) | Persistent browser MMORPG: game server, world, tools | Pre-alpha, playable |
 
 ### Maxxed AI
