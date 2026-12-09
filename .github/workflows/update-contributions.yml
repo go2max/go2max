@@ -1,0 +1,25 @@
+name: Update contribution count
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read count from public profile
+        run: |
+          html=$(curl -fsSL "https://github.com/users/go2max/contributions")
+          count=$(echo "$html" | tr -s ' \n' ' ' | grep -oE '[0-9][0-9,]* contributions in (the last year|[0-9]{4})' | head -1 | grep -oE '^[0-9][0-9,]*')
+          if [ -z "$count" ]; then echo "count not found; leaving README unchanged"; exit 0; fi
+          sed -i -E "s#<!--CONTRIB-->[^<]*<!--/CONTRIB-->#<!--CONTRIB-->${count}<!--/CONTRIB-->#g" README.md
+      - name: Commit if changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update contribution count"
+          git push

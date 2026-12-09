@@ -14,7 +14,7 @@ Sacramento, CA
 
 | | |
 |---|---|
-| **27,500+** | GitHub contributions in the past 12 months, public and private (GitHub's own count, nearly all since mid-2026) |
+| **<!--CONTRIB-->27,552<!--/CONTRIB-->** | GitHub contributions in the past year, updated daily from my [public profile](https://github.com/go2max) |
 | **A live MMORPG** | [Kheldra](https://kheldra.com): an original persistent browser world, playable today in pre-alpha |
 | **A SaaS platform** | [BayLineUp](https://baylineup.com): connecting local businesses through shared tools |
 | **An AI engineering agent** | Prompt in, merged pull request out (details below) |
@@ -32,6 +32,8 @@ An original, persistent browser MMORPG with no install. It is playable now, and 
 - Guilds, maze runs, housing and quests
 - Persistent characters with **no seasonal wipes** and **no pay-to-win**
 
+[Play now](https://play.kheldra.com/play) · [Patch notes](https://kheldra.com/site/patch-notes.html) · [Server status](https://kheldra.com/site/status.html)
+
 ## 🏪 BayLineUp: [baylineup.com](https://baylineup.com)
 
 A SaaS ecosystem where local businesses manage operations and connect through shared features such as sale boards.
@@ -47,10 +49,6 @@ A web app where I type a prompt and an agent takes it from request to merged cod
 **scope → assign → code → review → open PR → merge on approval**
 
 I stay in control of the merge button. The agent does the legwork, and the work runs in parallel.
-
-## 🕹️ Open Faldon v2
-
-Working with the owner of an established MMORPG on modernizing it: architecture, game systems, server infrastructure and hosting. Details to come.
 
 ---
 
