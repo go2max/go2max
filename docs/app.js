@@ -61,7 +61,7 @@ async function load() {
   try {
     rules = await (await fetch("data/games.json", { cache: "no-cache" })).json();
     board = await (await fetch("data/leaderboard.json", { cache: "no-cache" })).json();
-    $("#totals").textContent = `${board.plays} signatures · ${board.players.length} players`;
+    $("#totals").textContent = `${board.plays} signature${board.plays === 1 ? "" : "s"} · ${board.players.length} player${board.players.length === 1 ? "" : "s"}`;
   } catch (e) { $("#totals").textContent = "guestbook offline"; }
   window.Board = { get: () => board, rules: () => rules };
   if (cur && cur !== "terminal") renderBoard(cur);
