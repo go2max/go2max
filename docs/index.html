@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>max@maxxed: ~ (terminal, games, lessons)</title>
+<meta name="description" content="Max Uland's terminal: learn Linux and dev fundamentals, play five mini-games, and sign the guestbook.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="brand"><span class="g">max@maxxed</span><span class="d">:</span><span class="y">~</span><span class="d">$</span> <span class="w">./play</span></div>
+  <nav id="tabs" role="tablist"></nav>
+</header>
+<main>
+  <section id="pane-terminal" class="pane" role="tabpanel">
+    <div id="term" aria-live="polite"></div>
+  </section>
+  <section id="pane-game" class="pane" role="tabpanel" hidden>
+    <h1 id="gtitle"></h1>
+    <p id="gblurb" class="d"></p>
+    <div id="gbox" class="gbox"></div>
+    <div id="gend" class="gend" hidden></div>
+    <button id="gstart" class="btn">[ start ]</button>
+    <h2>top 10</h2>
+    <div id="board"></div>
+  </section>
+</main>
+<footer class="d">
+  <span id="totals">loading guestbook…</span> ·
+  <a href="https://github.com/go2max">github.com/go2max</a> ·
+  scores are signed with your GitHub handle and checked against per-game limits (honor system, no cheating please)
+</footer>
+<script src="games.js"></script>
+<script src="terminal.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

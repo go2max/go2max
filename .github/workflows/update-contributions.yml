@@ -5,6 +5,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: profile-writes
+  cancel-in-progress: false
 jobs:
   update:
     runs-on: ubuntu-latest
@@ -23,4 +26,5 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -a -m "Update contribution count"
+          git pull --rebase origin main
           git push

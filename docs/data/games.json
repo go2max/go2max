@@ -1,0 +1,7 @@
+{
+  "hack":     { "name": "Hack the Mainframe", "unit": "chars",  "max": 500 },
+  "snake":    { "name": "Snake",              "unit": "food",   "max": 300 },
+  "hunt":     { "name": "Monster Hunt",       "unit": "kills",  "max": 90 },
+  "binary":   { "name": "Binary Dash",        "unit": "solved", "max": 60 },
+  "sequence": { "name": "Sequence",           "unit": "level",  "max": 40 }
+}

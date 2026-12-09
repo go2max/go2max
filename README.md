@@ -9,6 +9,25 @@ Sacramento, CA
 
 <p align="center"><img src="assets/stats.svg" alt="GitHub contributions in the last year" width="820"></p>
 
+## `$ ./play`
+
+Five mini-games and a learn-to-use-Linux terminal, all in your browser. Beat the board and sign the guestbook with your GitHub handle.
+
+<p align="center">
+<a href="https://go2max.github.io/go2max/#terminal"><b>[ terminal ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#hack"><b>[ hack ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#snake"><b>[ snake ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#hunt"><b>[ hunt ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#binary"><b>[ binary ]</b></a> ·
+<a href="https://go2max.github.io/go2max/#sequence"><b>[ sequence ]</b></a>
+</p>
+
+<p align="center"><img src="assets/leaderboard.svg" alt="Guestbook: top players per game" width="820"></p>
+
+## `$ learn`
+
+New to code? Open the [terminal](https://go2max.github.io/go2max/#terminal) and type `learn`. Nine short lessons: the shell, grep and pipes, git, reading errors, thinking in systems, and working with AI agents. It is a safe virtual shell, so you cannot break anything.
+
 ## `$ ls ~/projects`
 
 ```
