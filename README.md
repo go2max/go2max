@@ -54,7 +54,7 @@ Portfolio projects: [Maxxed Prediction Console](https://maxuland.com/projects/ma
 ```
 kheldra/       persistent browser MMORPG          -> kheldra.com
 baylineup/     SaaS for connected local business  -> baylineup.com
-maxxed-ai/     autonomous engineering agent       -> (private)
+maxxed-ai/     autonomous engineering agent       -> 5 public plugins below
 prediction-console/  market research dashboard    -> maxuland.com/projects/
 torn-command-center/ read-only Torn PDA userscript -> maxuland.com/projects/
 rival-rush-arcade/   Unity party game (Android)   -> maxuland.com/projects/
@@ -98,6 +98,18 @@ prompt -> scope -> assign -> code -> review -> PR -> merge (on my approval)
 ```
 
 Work runs in parallel. I keep my hand on the merge button.
+
+**Proof: five WordPress plugins built this way** (public, GPL-2.0-or-later, each with tests, docs and an install guide). The agent wrote the code, and I directed and reviewed it. All five are read-only and keep data on your own server.
+
+| Plugin | What it does |
+| --- | --- |
+| [WordPress Role Auditor](https://github.com/go2max/wordpress-role-auditor-lite) | Lists every role, flags sensitive capabilities, labels accounts worth a second look |
+| [Orphan Page Finder](https://github.com/go2max/orphan-page-finder-lite) | Finds published pages that nothing links to, with CSV export |
+| [Duplicate Media Finder](https://github.com/go2max/duplicate-media-finder-lite) | Finds byte-identical files in the Media Library and writes a review-only plan |
+| [Broken Shortcode Finder](https://github.com/go2max/broken-shortcode-finder-lite) | Finds leftover or malformed shortcodes in posts |
+| [Accessibility Task Tracker](https://github.com/go2max/accessibility-task-tracker-lite) | Tracks accessibility fixes inside WordPress |
+
+The READMEs say plainly that the code is AI-generated and should be tried on staging first. I'd rather be upfront about that.
 
 ## `$ cat open-faldon.md`
 
