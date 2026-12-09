@@ -1,8 +1,12 @@
-# Max
+# Max Uland
+
+Founder, [Maxxed Technical Systems](https://github.com/Maxxed-Technical-Systems) · Sacramento, CA · [LinkedIn](https://www.linkedin.com/in/maxuland/) · [maxuland.com](https://maxuland.com)
 
 **Building complex software systems, leading technical implementation, and developing AI-driven engineering infrastructure.**
 
 I work across three levels: designing systems, directing the people and teams who build them, and shipping products end to end. My current focus is autonomous AI development agents that do real software engineering work, not just autocomplete.
+
+**27,500+ GitHub contributions in the past 12 months** (public and private, per GitHub's contribution graph; nearly all of it since mid-2026). "Contributions" is GitHub's own count, not a unique-commit tally.
 
 ---
 
@@ -59,6 +63,8 @@ Work toward an ecosystem where AI agents contribute to real software production.
 
 ## Links
 
+- [LinkedIn](https://www.linkedin.com/in/maxuland/)
+- [maxuland.com](https://maxuland.com)
 - [kheldra.com](https://kheldra.com)
 - [baylineup.com](https://baylineup.com)
 - [Maxxed Technical Systems](https://github.com/Maxxed-Technical-Systems)
