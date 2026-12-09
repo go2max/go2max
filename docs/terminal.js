@@ -35,11 +35,11 @@ const Term = (() => {
     ["Email systems and reputation", "Sending is easy. Staying deliverable is the work.\n  - Dedupe before sending.\n  - Suppression is permanent: unsubscribes and complaints are never mailed again.\n  - Remove hard bounces immediately.\n  - Cap volume. Ramp slowly.\n  - Log the source and validation date of every address.\n  - One-click unsubscribe.\n  - Log why each contact was sent or skipped, so every decision can be explained."]
   ];
   const QUIZ = [
-    ["Which command prints your current directory?", ["pwd"]],
-    ["Which flag makes ls show hidden files?", ["-a", "ls -a"]],
-    ["Which command counts lines in a file called log.txt? (give the full command)", ["wc -l log.txt", "wc -l < log.txt"]],
-    ["What symbol sends one command's output into another?", ["|", "pipe"]],
-    ["Which git command saves a snapshot of staged changes? (two words)", ["git commit", "commit"]]
+    ["Which command reports the current directory?", ["pwd"]],
+    ["Which ls flag includes hidden files?", ["-a", "ls -a"]],
+    ["Enter the command that counts lines in log.txt.", ["wc -l log.txt", "wc -l < log.txt"]],
+    ["Which symbol routes one command's output into the next?", ["|", "pipe"]],
+    ["Which git command stores a snapshot of staged changes? (two words)", ["git commit", "commit"]]
   ];
   const root = JSON.parse(JSON.stringify(FILES));
   let cwd = [], history = [], hi = 0, quiz = null, login = null, el, out, input, promptEl, ready = false;
@@ -120,7 +120,7 @@ const Term = (() => {
       const n = parseInt(args[0], 10); if (!(n >= 1 && n <= LESSONS.length)) throw `no lesson ${args[0]}. try: learn`;
       return `LESSON ${n}/${LESSONS.length}: ${LESSONS[n - 1][0]}\n\n${LESSONS[n - 1][1]}${n < LESSONS.length ? `\n\nnext: learn ${n + 1}` : "\n\nSequence complete. Build something. That is the next lesson."}`;
     },
-    quiz() { quiz = { i: 0, ok: 0 }; return "QUIZ: 5 questions. Type your answer.\n\n" + QUIZ[0][0]; },
+    quiz() { quiz = { i: 0, ok: 0 }; return "QUIZ: 5 questions. Enter your answer after each prompt.\n\n" + QUIZ[0][0]; },
     scores() {
       const b = window.Board && Board.get(); if (!b) return "guestbook not loaded";
       const r = window.Board.rules(); let s = `${b.plays} signatures, ${b.players.length} players\n`;
@@ -171,8 +171,8 @@ const Term = (() => {
     }
     if (quiz) {
       const q = QUIZ[quiz.i], ok = q[1].includes(line.trim().toLowerCase());
-      if (ok) quiz.ok++; print(ok ? "correct" : `not quite. answer: ${q[1][0]}`, ok ? "g" : "r");
-      if (++quiz.i < QUIZ.length) print("\n" + QUIZ[quiz.i][0]); else { print(`\nscore: ${quiz.ok}/${QUIZ.length}. ${quiz.ok >= 4 ? "Nice. Try 'learn' next." : "Run 'learn 1' and try again."}`, "y"); quiz = null; }
+      if (ok) quiz.ok++; print(ok ? "correct" : `incorrect. expected: ${q[1][0]}`, ok ? "g" : "r");
+      if (++quiz.i < QUIZ.length) print("\n" + QUIZ[quiz.i][0]); else { print(`\nscore: ${quiz.ok}/${QUIZ.length}. ${quiz.ok >= 4 ? "Pass. Continue with 'learn'." : "Below threshold. Run 'learn 1', then retry."}`, "y"); quiz = null; }
       setPrompt(); return;
     }
     if (line.trim()) { history.push(line); hi = history.length; try { const r = run(line); if (r) print(r); } catch (e) { print(String(e), "r"); } }
@@ -190,7 +190,7 @@ const Term = (() => {
     el = document.getElementById("term");
     el.innerHTML = `<div id="out"></div><div class="row"><span class="g" id="pr"></span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="terminal input"></div>`;
     out = el.querySelector("#out"); input = el.querySelector("#cmd"); promptEl = el.querySelector("#pr");
-    print("max@maxxed: welcome, guest.\nThis is a safe, virtual terminal. Nothing here touches your machine.\n\nnew to the command line? type: learn\nwant a challenge? type: play\nlost? type: help\nwant a public name? type: login\n", "g");
+    print("max@maxxed: session open. user = guest.\nSandboxed virtual terminal. Nothing here touches your machine.\n\nlearn   begin the lessons\nplay    open a game\nhelp    list commands\nlogin   claim a public name\n", "g");
     setPrompt();
     input.addEventListener("keydown", e => {
       if (e.key === "Enter") { const v = input.value; input.value = ""; submit(v); }
