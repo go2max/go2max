@@ -1,70 +1,74 @@
-# Max Uland
-
-Founder, [Maxxed Technical Systems](https://github.com/Maxxed-Technical-Systems) · Sacramento, CA · [LinkedIn](https://www.linkedin.com/in/maxuland/) · [maxuland.com](https://maxuland.com)
-
-**Building complex software systems, leading technical implementation, and developing AI-driven engineering infrastructure.**
-
-I work across three levels: designing systems, directing the people and teams who build them, and shipping products end to end. My current focus is autonomous AI development agents that do real software engineering work, not just autocomplete.
-
-**27,500+ GitHub contributions in the past 12 months** (public and private, per GitHub's contribution graph; nearly all of it since mid-2026). "Contributions" is GitHub's own count, not a unique-commit tally.
+<h1 align="center">Max Uland</h1>
+<p align="center"><b>Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a></b><br>
+Architect of complex systems · Technical leader · Builder of AI engineering agents</p>
+<p align="center">
+<a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> ·
+<a href="https://maxuland.com">maxuland.com</a> ·
+<a href="mailto:Max.uland1337@gmail.com">Email</a> ·
+Sacramento, CA
+</p>
 
 ---
 
-## Featured projects
+## 🏆 Trophy case
 
-### [Kheldra](https://kheldra.com): persistent-world MMORPG
-Multiplayer online RPG built under [Maxxed Technical Systems](https://github.com/Maxxed-Technical-Systems/Kheldra).
-- Persistent world: chunk-based geography, world streaming, stable entity IDs, interest management, simulation ownership
-- NPC and monster behaviour and spawning, combat, progression, skills, items, quests, economy
-- Map generation and population, game-master tooling, browser-based client
-- Concurrency, scalability and world-state/database design
+| | |
+|---|---|
+| **27,500+** | GitHub contributions in the past 12 months, public and private (GitHub's own count, nearly all since mid-2026) |
+| **A live MMORPG** | [Kheldra](https://kheldra.com): an original persistent browser world, playable today in pre-alpha |
+| **A SaaS platform** | [BayLineUp](https://baylineup.com): connecting local businesses through shared tools |
+| **An AI engineering agent** | Prompt in, merged pull request out (details below) |
+| **CTO-level fintech work** | Led technical direction for an international money-transfer company, 2024 |
 
-### [BayLineUp](https://baylineup.com): SaaS for connected local businesses
-Business operations platform where shared resources (such as sale boards) let businesses build networks naturally.
-- Multi-business SaaS architecture, onboarding and workflow automation
-- AI email-agent infrastructure on Resend: contact enrichment, sending-eligibility checks, suppression/bounce handling, deduplication, send controls
+---
+
+## 🎮 Kheldra: [kheldra.com](https://kheldra.com)
+
+An original, persistent browser MMORPG with no install. It is playable now, and I'm building both the server and the world.
+
+- Classless progression: any player can learn any skill
+- Melee, archery and magic; hunting, taming, summons and mounts
+- Farming, construction, crafting and player-run commerce
+- Guilds, maze runs, housing and quests
+- Persistent characters with **no seasonal wipes** and **no pay-to-win**
+
+## 🏪 BayLineUp: [baylineup.com](https://baylineup.com)
+
+A SaaS ecosystem where local businesses manage operations and connect through shared features such as sale boards.
+
+- Multi-business platform architecture and workflow automation
+- AI email agents on Resend: contact enrichment, eligibility checks, suppression and bounce handling, dedupe and send controls
 - API integrations and OAuth
 
-### Open Faldon v2: legacy MMORPG modernization
-Technical and commercial groundwork around an established MMORPG.
-- Analysis of existing game architecture, client compatibility, mechanics, monsters and pets
-- Server, hosting and deployment architecture; operating-cost analysis
+## 🤖 Maxxed AI: autonomous engineering
 
-### Maxxed AI: autonomous development agents
-Work toward an ecosystem where AI agents contribute to real software production.
-- Multi-agent orchestration and task delegation, parallel development
-- Automated code review, repository analysis, AI-assisted debugging
-- Local AI and multi-GPU infrastructure planning
+A web app where I type a prompt and an agent takes it from request to merged code:
 
----
+**scope → assign → code → review → open PR → merge on approval**
 
-## Experience
+I stay in control of the merge button. The agent does the legwork, and the work runs in parallel.
 
-**Sentt, international money-transfer fintech: CTO-level technical leadership**
-- Oversaw how software systems were implemented and coordinated with developers
-- Worked through international licensing, country-specific regulatory allowances and KYC requirements
-- Connected business and regulatory requirements to technical implementation
+## 🕹️ Open Faldon v2
+
+Working with the owner of an established MMORPG on modernizing it: architecture, game systems, server infrastructure and hosting. Details to come.
 
 ---
 
-## Areas of focus
+## 💼 Sentt: international fintech (2024)
 
-| Domain | Focus |
-| --- | --- |
-| Architecture | System design, distributed systems |
-| AI engineering | Autonomous agents, multi-agent workflows, automation |
-| Backend and full-stack | APIs, servers, databases, persistent state |
-| SaaS | Multi-business platforms, integrations |
-| Game systems | MMORPG servers, multiplayer, economies |
-| Fintech | Cross-border payments, KYC, licensing |
-| Leadership | Developer coordination, implementation oversight |
+CTO-level technical leadership of a team of six over eight months. I directed implementation, coordinated developers, and worked through the licensing, KYC and country-specific rules needed to enable international money transfers.
 
 ---
 
-## Links
+## 🛠️ Stack
 
-- [LinkedIn](https://www.linkedin.com/in/maxuland/)
-- [maxuland.com](https://maxuland.com)
-- [kheldra.com](https://kheldra.com)
-- [baylineup.com](https://baylineup.com)
-- [Maxxed Technical Systems](https://github.com/Maxxed-Technical-Systems)
+**I write:** SQL · C · Java · JavaScript · Python
+**I direct and architect:** full-stack web, multiplayer servers, SaaS, AI-agent systems
+
+## 🔭 Focus areas
+
+Software architecture · technical leadership · AI-assisted and autonomous development · multiplayer server design · SaaS and business automation · fintech compliance
+
+---
+
+*Most production work lives in private repositories. Public code is a small slice of what I ship.*
