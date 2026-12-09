@@ -91,6 +91,7 @@ A terminal that teaches the command line and how real systems are built, plus fi
 </p>
 
 <p align="center"><img src="assets/leaderboard.svg" alt="Guestbook: top players per game" width="820"></p>
+<p align="center"><sub>Stopped by? <a href="https://github.com/go2max/go2max/issues/new?title=checkin&body=Check-in.%20Submit%20as%20is;%20the%20bot%20counts%20it%20and%20closes%20it.">Check in</a> (GitHub login, opens a public issue, one per day) and the bot gives you a friendly public name. Only check-ins and signatures are counted.</sub></p>
 
 ## Latest ships
 
