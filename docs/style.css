@@ -30,4 +30,40 @@ canvas{background:#010409;border:1px solid var(--line);max-width:100%}
 #gstart{margin-top:10px}
 table{border-collapse:collapse;width:100%}td,th{padding:3px 10px;text-align:left;border-bottom:1px solid var(--line)}th{color:var(--d);font-weight:normal}
 footer{max-width:900px;margin:0 auto;padding:16px;font-size:12px}
-@media(max-width:520px){.cell{width:64px;height:64px}.pad{width:90px;height:90px}}
+
+/* ---- new controls ---- */
+.small{font-size:12px}
+.cv{width:100%;max-width:320px;height:auto;aspect-ratio:1;touch-action:none;image-rendering:pixelated}
+.dpad{display:grid;grid-template-columns:repeat(3,56px);grid-auto-rows:48px;gap:6px;justify-content:center}
+.dpad .btn{padding:0;font-size:18px;touch-action:manipulation}
+.cell.imp{background:#3b1d5a;color:var(--w)}.cell.gold{background:#d29922;color:var(--bg);font-weight:bold}.cell.bomb{background:var(--r);color:var(--w)}
+.cell,.pad{touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.bitrow{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.bit{display:flex;flex-direction:column;align-items:center;gap:4px;width:56px;padding:8px 0;background:var(--panel);border:2px solid var(--line);border-radius:8px;color:var(--d);font:inherit;cursor:pointer;touch-action:manipulation}
+.bit .bv{font-size:24px}.bit .bw{font-size:11px}
+.bit.on{background:#0b1f12;border-color:var(--g);color:var(--g)}
+#board{overflow-x:auto}
+.gbox>*{max-width:100%}
+
+/* ---- mobile / small screens ---- */
+html{-webkit-text-size-adjust:100%}
+#term{min-height:55vh;max-height:70vh;min-height:55dvh;max-height:70dvh;overflow-x:hidden;overflow-wrap:anywhere}
+#term .row{flex-wrap:wrap;gap:0 8px}
+#term #pr{white-space:nowrap;flex:0 0 auto}
+#term input{flex:1 1 8ch;min-width:0}
+.target{overflow-wrap:anywhere}
+@media(max-width:600px){
+  body{font-size:14px}
+  header{padding:8px 10px;gap:6px}
+  main{padding:10px}
+  #tabs button{padding:4px 8px}
+  #term{padding:10px;font-size:13px}
+  #term input,.gbox input{font-size:16px}  /* stops iOS zoom-on-focus */
+  .target{font-size:16px}
+  .gbox{padding:10px;min-height:220px}
+  .cell{width:72px;height:72px}.pad{width:96px;height:96px}
+  .bit{width:40px}.bit .bv{font-size:20px}
+  .hud{gap:12px;flex-wrap:wrap;justify-content:center}
+  footer{padding:10px}
+}
+@media(max-width:360px){.cell{width:60px;height:60px}.pad{width:80px;height:80px}.bit{width:34px}}

@@ -24,13 +24,18 @@ function reply(close, comment) { fs.writeFileSync(OUT, JSON.stringify({ close, c
 if (require.main === module) {
   const ev = JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH, "utf8"));
   if (ev.action !== "opened" || !ev.issue) process.exit(0);
-  const m = /^sign\|([a-z]{1,12})\|(\d{1,4})$/.exec(String(ev.issue.title).trim());
+  const m = /^sign\|([a-z]{1,12})\|(\d{1,4})\|(\d{1,5})$/.exec(String(ev.issue.title).trim());
   const handle = String(ev.issue.user && ev.issue.user.login || "");
   if (!m) { reply(false, ""); process.exit(0); }          // not a signing issue: leave it alone
-  const [, game, raw] = m, score = parseInt(raw, 10);
+  const [, game, raw, rawSeed] = m, score = parseInt(raw, 10), seed = parseInt(rawSeed, 10);
   if (!/^[A-Za-z0-9-]{1,39}$/.test(handle)) { reply(true, "Could not read a valid GitHub handle."); process.exit(0); }
   if (!rules[game]) { reply(true, "Unknown game."); process.exit(0); }
   if (score < 1 || score > rules[game].max) { reply(true, `Score rejected: ${game} scores must be between 1 and ${rules[game].max}.`); process.exit(0); }
+  if (seed < 1 || seed > 10000) { reply(true, "Seed must be between 1 and 10000."); process.exit(0); }
+  const SEEN = "docs/data/seen.json", seen = fs.existsSync(SEEN) ? JSON.parse(fs.readFileSync(SEEN, "utf8")) : {}, sk = `${handle}|${game}`;
+  seen[sk] = seen[sk] || [];
+  if (seen[sk].includes(seed)) { reply(true, `Already signed: seed ${seed} of ${rules[game].name} was already recorded for @${handle}. Play a new round for a new seed.`); process.exit(0); }
+  seen[sk].push(seed); fs.writeFileSync(SEEN, JSON.stringify(seen) + "\n");
   const data = JSON.parse(fs.readFileSync(BOARD, "utf8")), g = data.games[game];
   data.plays += 1; g.plays += 1;
   if (!data.players.includes(handle)) data.players.push(handle);

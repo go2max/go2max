@@ -162,7 +162,7 @@ const Term = (() => {
     el = document.getElementById("term");
     el.innerHTML = `<div id="out"></div><div class="row"><span class="g" id="pr"></span><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="terminal input"></div>`;
     out = el.querySelector("#out"); input = el.querySelector("#cmd"); promptEl = el.querySelector("#pr");
-    print("max@maxxed: welcome, guest.\nThis is a safe, virtual terminal. Nothing here touches your machine.\n\nnew to the command line? type:  learn\nwant a challenge?        type:  play\nlost?                    type:  help\n", "g");
+    print("max@maxxed: welcome, guest.\nThis is a safe, virtual terminal. Nothing here touches your machine.\n\nnew to the command line? type: learn\nwant a challenge? type: play\nlost? type: help\n", "g");
     setPrompt();
     input.addEventListener("keydown", e => {
       if (e.key === "Enter") { const v = input.value; input.value = ""; submit(v); }
