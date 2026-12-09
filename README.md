@@ -1,141 +1,116 @@
-<p align="center"><img src="assets/headshot.jpg" alt="Max Uland" width="140" style="border-radius:50%"></p>
+<p align="center"><img src="assets/headshot.jpg" alt="Max Uland" width="120"></p>
 <h1 align="center">Max Uland</h1>
-<p align="center"><b>Technical program leader and builder</b><br>
-20+ years leading technical programs and business operations, including project delivery exceeding $1M,<br>
-plus hands-on work building websites, apps, automation and AI-assisted products.</p>
+<p align="center">Technical founder and software architect. AI systems, SaaS, fintech, multiplayer games. I turn complex ideas into working software.</p>
+<p align="center"><a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> · <a href="https://maxuland.com">maxuland.com</a> · <a href="https://maxuland.com/contact/">Contact</a> · <a href="https://maxuland.com/resume/">Resume</a><br>
+Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a>. Sacramento, CA. Open to part-time roles and retainer work.</p>
 
-<p align="center"><b>Open to part-time roles and retainer projects (about 10 hours a week).</b><br>
-<a href="https://maxuland.com/contact/">Work with me</a> ·
-<a href="mailto:Max.uland1337@gmail.com">Max.uland1337@gmail.com</a> ·
-<a href="https://maxuland.com/resume/">Resume</a> ·
-<a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> ·
-<a href="https://maxuland.com">maxuland.com</a></p>
-
-<p align="center">Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a> · Sacramento, CA</p>
-
-<p align="center"><img src="assets/terminal.svg" alt="max@maxxed terminal: whoami, projects, stack" width="820"></p>
+<p align="center"><img src="assets/terminal.svg" alt="Terminal: whoami, projects, stack" width="820"></p>
 
 <p align="center"><img src="assets/stats.svg" alt="GitHub contributions in the last year" width="820"></p>
+<p align="center"><sub>GitHub's contribution count for the last 12 months, public and private, read daily from my profile. It counts commits, pull requests, issues and reviews, so it is not a commit count.</sub></p>
 
-## `$ ./play`
+## What I build
 
-Five mini-games and a learn-to-use-Linux terminal, all in your browser. Beat the board and sign the guestbook with your GitHub handle.
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Kheldra](https://kheldra.com) | Persistent browser MMORPG: game server, world, tools | Pre-alpha, playable |
+| [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | In development |
+| Maxxed AI | Agent workflow from prompt to reviewed pull request | Workflow working; wider autonomy planned |
+| [Open Faldon v2](https://open-faldon.org) | MMORPG project under Maxxed Technical Systems | See the site |
+| Sentt | International money-transfer fintech | CTO-level technical leadership, 2024 |
+
+### Kheldra
+
+<p align="center"><img src="assets/kheldra.jpg" alt="Kheldra in-game world art" width="640"></p>
+
+An original, persistent MMORPG that runs in the browser. Per kheldra.com, accounts, combat, mazes, quests, markets, housing, guilds and professions are playable now, with many systems still being tuned.
+
+- World and map systems, wilderness spawning, NPC and monster populations
+- Combat, skills, progression, items, equipment and loot
+- Quests, merchants, mazes and dungeons
+- Persistence, server performance, administration tools, map editing and world-building tools
+
+The hard problem is the world architecture: coordinating map geography, NPCs, monster populations, spawning and gameplay systems inside one persistent simulation. The goal is a much larger world with more players and specialized map regions. That is a goal, not a finished feature. The first true dungeon is still in development.
+
+[Play](https://play.kheldra.com/play) · [Patch notes](https://kheldra.com/site/patch-notes.html) · [Server status](https://kheldra.com/site/status.html)
+
+### BayLineUp
+
+Business software built around standard operating procedures and day-to-day operations, designed so that businesses connect through shared features (sale boards and related tools) instead of staying isolated.
+
+- Business onboarding and business data management
+- Email automation and AI-assisted workflows
+- Contact acquisition and enrichment, with source validation
+- An email agent for business outreach with safeguards: contact-quality checks, deduplication, suppression, bounce handling and sending limits
+
+I do not publish user or customer counts. [baylineup.com](https://baylineup.com)
+
+### Maxxed AI
+
+The aim is development agents that work on real projects, not a chatbot or autocomplete.
+
+| | |
+| --- | --- |
+| Working | A web app where I enter a prompt and an agent scopes the task, assigns it, writes the code, reviews it and opens a pull request. Merging happens only when I approve. |
+| Evidence | Five public WordPress plugins built this way (below) |
+| Planned or researched | Agents coordinating across several repositories, specialized roles, dedicated GPU hardware. None of this is running yet. |
+
+| Plugin | What it does |
+| --- | --- |
+| [WordPress Role Auditor](https://github.com/go2max/wordpress-role-auditor-lite) | Lists roles, flags sensitive capabilities, labels accounts worth reviewing |
+| [Orphan Page Finder](https://github.com/go2max/orphan-page-finder-lite) | Finds published pages nothing links to, with CSV export |
+| [Duplicate Media Finder](https://github.com/go2max/duplicate-media-finder-lite) | Finds byte-identical media files and writes a review-only plan |
+| [Broken Shortcode Finder](https://github.com/go2max/broken-shortcode-finder-lite) | Finds leftover or malformed shortcodes in posts |
+| [Accessibility Task Tracker](https://github.com/go2max/accessibility-task-tracker-lite) | Tracks accessibility fixes inside WordPress |
+
+GPL-2.0-or-later, with tests and docs. Each README states that the code is AI-generated and should be tried on staging first.
+
+### Sentt
+
+CTO-level technical leadership for an international money-transfer company, 2024.
+
+- Oversaw how the software systems were implemented
+- Ran technical discussions and meetings with the developers and coordinated implementation decisions
+- Worked through international licensing requirements and country-specific regulatory permissions
+- Reviewed KYC requirements and allowances across jurisdictions, and worked to keep the technical implementation aligned with them
+
+This was work at the boundary between the technology, the business and regulation, not only developer management.
+
+## Stack
+
+| Area | Hands-on | Directed or coordinated |
+| --- | --- | --- |
+| Languages | SQL, C, Java, JavaScript, Python | |
+| Runtime and data | Node.js, PostgreSQL | Database and infrastructure decisions |
+| Hosting | Vercel, self-hosted game servers | Deployment strategy |
+| Architecture | System and backend design | Overall architecture, technical planning |
+| Delivery | Product development | Developer coordination, code review, implementation oversight, integration planning |
+| AI | Agent workflows | AI agent orchestration |
+
+I write code and I also direct implementation. Most production work is in private repositories, so the public ones here are a small sample.
+
+## Play and learn
+
+A terminal that teaches the command line and how real systems are built, plus five small games with a signed guestbook (your GitHub username is the signature). No analytics or tracking.
 
 <p align="center">
-<a href="https://go2max.github.io/go2max/#terminal"><b>[ terminal ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#hack"><b>[ hack ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#snake"><b>[ snake ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#hunt"><b>[ hunt ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#binary"><b>[ binary ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#sequence"><b>[ sequence ]</b></a> ·
-<a href="https://go2max.github.io/go2max/#stats"><b>[ stats ]</b></a>
+<a href="https://go2max.github.io/go2max/#terminal"><b>terminal</b></a> ·
+<a href="https://go2max.github.io/go2max/#hack"><b>hack</b></a> ·
+<a href="https://go2max.github.io/go2max/#snake"><b>snake</b></a> ·
+<a href="https://go2max.github.io/go2max/#hunt"><b>hunt</b></a> ·
+<a href="https://go2max.github.io/go2max/#binary"><b>binary</b></a> ·
+<a href="https://go2max.github.io/go2max/#sequence"><b>sequence</b></a> ·
+<a href="https://go2max.github.io/go2max/#stats"><b>stats</b></a>
 </p>
 
 <p align="center"><img src="assets/leaderboard.svg" alt="Guestbook: top players per game" width="820"></p>
 
-<p align="center"><a href="https://go2max.github.io/go2max/#stats"><img src="assets/visitors.svg" alt="Anonymous visitor stats: visits, unique visitors, return rate" width="820"></a></p>
+## Latest ships
 
-Visit stats are anonymous: a random ID in your browser, no IP addresses or accounts. In the [terminal](https://go2max.github.io/go2max/#terminal), type `login` to get a friendly public name.
+<!--SHIPS-->
+**October 28, 2026**: Mazes now support room-by-room travel, puzzle hints, boss-room interactions and clear finish or leave controls. Pressing F inside an instance now finds nearby lootable corpses. Resource nodes use per-character cooldowns, while wilderness resources and monsters respawn over time. Fishing spots now appear across lakes, ponds, rivers and coasts. Tool and gear durability now follows a tier-based use model, and repair... [Full changelog](https://kheldra.com/site/patch-notes.html#patch-2026-10-28)
+<!--/SHIPS-->
 
-## `$ learn`
+## Contact
 
-New to code? Open the [terminal](https://go2max.github.io/go2max/#terminal) and type `learn`. Nine short lessons: the shell, grep and pipes, git, reading errors, thinking in systems, and working with AI agents. It is a safe virtual shell, so you cannot break anything.
-
-## `$ ls ~/live`
-
-```
-techmaxxed.com          Maxxed Technical Systems: apps, WordPress products, support
-bunchsigning.com        A. Bunch Mobile Notary
-maxxedpix.com           Maxxed Pix: photography
-norcalcashforcars.com   NorCal Cash for Cars
-```
-
-[techmaxxed.com](https://techmaxxed.com) · [bunchsigning.com](https://bunchsigning.com) · [maxxedpix.com](https://maxxedpix.com) · [norcalcashforcars.com](https://norcalcashforcars.com) · [full portfolio and resume](https://maxuland.com)
-
-Portfolio projects: [Maxxed Prediction Console](https://maxuland.com/projects/maxxed-prediction-console/) · [Torn Maxxed Command Center](https://maxuland.com/projects/torn-maxxed-command-center/) · [Rival Rush Arcade](https://maxuland.com/projects/rival-rush-arcade/)
-
-## `$ ls ~/projects`
-
-```
-kheldra/       persistent browser MMORPG          -> kheldra.com
-baylineup/     SaaS for connected local business  -> baylineup.com
-maxxed-ai/     autonomous engineering agent       -> 5 public plugins below
-prediction-console/  market research dashboard    -> maxuland.com/projects/
-torn-command-center/ read-only Torn PDA userscript -> maxuland.com/projects/
-rival-rush-arcade/   Unity party game (Android)   -> maxuland.com/projects/
-open-faldon/   MMORPG modernization               -> open-faldon.org
-sentt/         international money transfer       -> CTO-level, 2024
-```
-
-## `$ cat kheldra.md`
-
-An original persistent browser MMORPG. No install, playable now in pre-alpha. I build the server and the world.
-
-```
-[x] classless progression - any player learns any skill
-[x] melee / archery / magic, hunting, taming, mounts
-[x] farming, construction, crafting, player commerce
-[x] guilds, maze runs, housing, quests
-[x] no seasonal wipes, no pay-to-win
-```
-
-[play](https://play.kheldra.com/play) · [site](https://kheldra.com) · [patch notes](https://kheldra.com/site/patch-notes.html) · [server status](https://kheldra.com/site/status.html)
-
-## `$ cat baylineup.md`
-
-SaaS where local businesses run operations and connect through shared tools like sale boards.
-
-```
-[x] multi-business architecture, workflow automation
-[x] AI email agents (Resend): enrichment, eligibility,
-    suppression + bounce handling, dedupe, send controls
-[x] API integrations + OAuth
-```
-
-[baylineup.com](https://baylineup.com)
-
-## `$ ./maxxed-ai --run`
-
-A web app: type a prompt, an agent does the rest.
-
-```
-prompt -> scope -> assign -> code -> review -> PR -> merge (on my approval)
-```
-
-Work runs in parallel. I keep my hand on the merge button.
-
-**Proof: five WordPress plugins built this way** (public, GPL-2.0-or-later, each with tests, docs and an install guide). The agent wrote the code, and I directed and reviewed it. All five are read-only and keep data on your own server.
-
-| Plugin | What it does |
-| --- | --- |
-| [WordPress Role Auditor](https://github.com/go2max/wordpress-role-auditor-lite) | Lists every role, flags sensitive capabilities, labels accounts worth a second look |
-| [Orphan Page Finder](https://github.com/go2max/orphan-page-finder-lite) | Finds published pages that nothing links to, with CSV export |
-| [Duplicate Media Finder](https://github.com/go2max/duplicate-media-finder-lite) | Finds byte-identical files in the Media Library and writes a review-only plan |
-| [Broken Shortcode Finder](https://github.com/go2max/broken-shortcode-finder-lite) | Finds leftover or malformed shortcodes in posts |
-| [Accessibility Task Tracker](https://github.com/go2max/accessibility-task-tracker-lite) | Tracks accessibility fixes inside WordPress |
-
-The READMEs say plainly that the code is AI-generated and should be tried on staging first. I'd rather be upfront about that.
-
-## `$ cat open-faldon.md`
-
-Working with the game's owner on modernizing an established MMORPG: architecture, game systems, server infrastructure, hosting.
-
-[open-faldon.org](https://open-faldon.org)
-
-## `$ git log sentt`
-
-```
-2024 | 8 months | team of 6 | CTO-level technical leadership
-     | directed implementation, coordinated developers,
-     | worked the licensing + KYC rules for international money transfers
-```
-
-## `$ echo $STACK`
-
-```
-writes:     SQL  C  Java  JavaScript  Python
-directs:    full-stack web, multiplayer servers, SaaS, AI-agent systems
-focus:      architecture, technical leadership, autonomous dev, fintech compliance
-```
-
-<sub>Most production work lives in private repositories. Public code is a small slice of what I ship.</sub>
+[LinkedIn](https://www.linkedin.com/in/maxuland/) or the [contact form](https://maxuland.com/contact/). Open to part-time roles and retainer projects.

@@ -45,6 +45,8 @@ if (require.main === module) {
   g.top.sort((a, b) => b.score - a.score || a.date.localeCompare(b.date));
   g.top = g.top.slice(0, 10);
   fs.writeFileSync(BOARD, JSON.stringify(data, null, 1) + "\n");
+  const HIST = "docs/data/history.json", hist = fs.existsSync(HIST) ? JSON.parse(fs.readFileSync(HIST, "utf8")) : { days: {} }, day = new Date().toISOString().slice(0, 10);
+  hist.days[day] = (hist.days[day] || 0) + 1; fs.writeFileSync(HIST, JSON.stringify(hist) + "\n");
   fs.writeFileSync("assets/leaderboard.svg", renderSvg(data));
   reply(true, `Signed, @${handle}: ${score} in ${rules[game].name}. Thanks for playing!`);
 }

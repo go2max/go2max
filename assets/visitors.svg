@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="820" height="150" viewBox="0 0 820 150" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
-<rect width="820" height="150" rx="10" fill="#0d1117" stroke="#30363d"/>
-<text x="22" y="34" font-size="15"><tspan fill="#3fb950">max@maxxed</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#d29922">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">./visitors --anonymous</tspan></text>
-<text x="22" y="88" font-size="34" font-weight="bold" fill="#3fb950">0</text><text x="22" y="110" font-size="12" fill="#8b949e">site visits</text><text x="210" y="88" font-size="34" font-weight="bold" fill="#3fb950">0</text><text x="210" y="110" font-size="12" fill="#8b949e">unique visitors</text><text x="400" y="88" font-size="34" font-weight="bold" fill="#3fb950">0%</text><text x="400" y="110" font-size="12" fill="#8b949e">come back</text>
-<text x="560" y="100" font-size="12" fill="#8b949e">daily bars appear after day 2</text><text x="560" y="136" font-size="11" fill="#8b949e">last 14 days</text>
-<text x="22" y="136" font-size="11" fill="#8b949e">2026-12-09 · no IPs stored · go2max.github.io/go2max/#stats</text>
-</svg>

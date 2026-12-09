@@ -70,4 +70,3 @@ async function load() {
 renderTabs(); window.addEventListener("hashchange", route);
 load().then(route);
 route();
-Stats.track().then(r => { if (r === "counted" && cur === "stats") Stats.render($("#stats-root")); });
