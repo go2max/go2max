@@ -1,11 +1,19 @@
-<p align="center"><img src="assets/terminal.svg" alt="max@maxxed terminal: whoami, projects, stack" width="820"></p>
+<p align="center"><img src="assets/headshot.jpg" alt="Max Uland" width="140" style="border-radius:50%"></p>
+<h1 align="center">Max Uland</h1>
+<p align="center"><b>Technical program leader and builder</b><br>
+20+ years leading technical programs and business operations, including project delivery exceeding $1M,<br>
+plus hands-on work building websites, apps, automation and AI-assisted products.</p>
 
-<p align="center">
-<a href="https://www.linkedin.com/in/maxuland/">linkedin</a> ·
-<a href="https://maxuland.com">maxuland.com</a> ·
-<a href="mailto:Max.uland1337@gmail.com">email</a> ·
-Sacramento, CA
-</p>
+<p align="center"><b>Open to part-time roles and retainer projects (about 10 hours a week).</b><br>
+<a href="https://maxuland.com/contact/">Work with me</a> ·
+<a href="mailto:Max.uland1337@gmail.com">Max.uland1337@gmail.com</a> ·
+<a href="https://maxuland.com/resume/">Resume</a> ·
+<a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> ·
+<a href="https://maxuland.com">maxuland.com</a></p>
+
+<p align="center">Founder, <a href="https://github.com/Maxxed-Technical-Systems">Maxxed Technical Systems</a> · Sacramento, CA</p>
+
+<p align="center"><img src="assets/terminal.svg" alt="max@maxxed terminal: whoami, projects, stack" width="820"></p>
 
 <p align="center"><img src="assets/stats.svg" alt="GitHub contributions in the last year" width="820"></p>
 
@@ -39,12 +47,17 @@ norcalcashforcars.com   NorCal Cash for Cars
 
 [techmaxxed.com](https://techmaxxed.com) · [bunchsigning.com](https://bunchsigning.com) · [maxxedpix.com](https://maxxedpix.com) · [norcalcashforcars.com](https://norcalcashforcars.com) · [full portfolio and resume](https://maxuland.com)
 
+Portfolio projects: [Maxxed Prediction Console](https://maxuland.com/projects/maxxed-prediction-console/) · [Torn Maxxed Command Center](https://maxuland.com/projects/torn-maxxed-command-center/) · [Rival Rush Arcade](https://maxuland.com/projects/rival-rush-arcade/)
+
 ## `$ ls ~/projects`
 
 ```
 kheldra/       persistent browser MMORPG          -> kheldra.com
 baylineup/     SaaS for connected local business  -> baylineup.com
 maxxed-ai/     autonomous engineering agent       -> (private)
+prediction-console/  market research dashboard    -> maxuland.com/projects/
+torn-command-center/ read-only Torn PDA userscript -> maxuland.com/projects/
+rival-rush-arcade/   Unity party game (Android)   -> maxuland.com/projects/
 open-faldon/   MMORPG modernization               -> open-faldon.org
 sentt/         international money transfer       -> CTO-level, 2024
 ```
