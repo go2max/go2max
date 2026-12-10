@@ -20,10 +20,11 @@ function renderTabs() {
   $("#tabs").onclick = e => { const t = e.target.dataset && e.target.dataset.t; if (t) location.hash = t; };
 }
 
+const esc = v => String(v).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;", "'": "&#39;" }[c]));
 function renderBoard(id) {
   const top = board && board.games[id] ? board.games[id].top : [];
   $("#board").innerHTML = top.length
-    ? `<table><tr><th>#</th><th>handle</th><th>${rules[id].unit}</th><th>date</th></tr>${top.map((e, i) => `<tr><td>${i + 1}</td><td><a href="https://github.com/${e.handle}">@${e.handle}</a></td><td class="y">${e.score}</td><td class="d">${e.date}</td></tr>`).join("")}</table>`
+    ? `<table><tr><th>#</th><th>handle</th><th>${rules[id].unit}</th><th>date</th></tr>${top.map((e, i) => `<tr><td>${i + 1}</td><td><a href="https://github.com/${encodeURIComponent(e.handle)}">@${esc(e.handle)}</a></td><td class="y">${esc(e.score)}</td><td class="d">${esc(e.date)}</td></tr>`).join("")}</table>`
     : `<p class="d">No signatures yet. Be the first.</p>`;
 }
 

@@ -5,7 +5,8 @@ import { createHash } from "node:crypto";
 const ORIGINS = ["https://go2max.github.io", "http://localhost:8123"];
 const SECTIONS = ["terminal", "hack", "snake", "hunt", "binary", "sequence", "stats"];
 const BOT = /bot|crawl|spider|slurp|preview|headless|python-requests|curl\/|wget|facebookexternalhit|monitor/i;
-const DAILY_CAP = 5000;
+const DAILY_CAP = 5000, HIT_CAP = 50000, KEEP_DAYS = 120;
+let cache = null, cacheAt = 0;
 
 async function q(text, params = []) {
   const url = process.env.DATABASE_URL, host = new URL(url).host;
@@ -26,6 +27,8 @@ async function hit(req, h) {
   if (!/^[a-z0-9]{16,40}$/.test(id) || !SECTIONS.includes(section)) return json({ ok: false }, 400, h);
   const day = today(), vid = hash(id);
   const [{ n }] = await q("SELECT count(*) AS n FROM daily WHERE day = $1", [day]);
+  const [{ h: hits }] = await q("SELECT COALESCE(sum(hits), 0) AS h FROM sections WHERE day = $1", [day]);
+  if (num(hits) >= HIT_CAP) return json({ ok: true, counted: false }, 200, h);
   const known = await q("SELECT 1 FROM visitors WHERE vid = $1", [vid]);
   if (num(n) >= DAILY_CAP && !known.length) return json({ ok: true, counted: false }, 200, h);
   const ins = await q("INSERT INTO daily (day, vid, is_new) VALUES ($1, $2, $3) ON CONFLICT DO NOTHING RETURNING 1 AS x", [day, vid, !known.length]);
@@ -34,6 +37,10 @@ async function hit(req, h) {
   return json({ ok: true, counted: true }, 200, h);
 }
 async function stats(h) {
+  if (cache && Date.now() - cacheAt < 60000) return json(cache, 200, { ...h, "Cache-Control": "public, max-age=60" });
+  await q("DELETE FROM daily WHERE day < current_date - $1::int", [KEEP_DAYS]);
+  await q("DELETE FROM sections WHERE day < current_date - $1::int", [KEEP_DAYS]);
+  await q("DELETE FROM visitors WHERE last_day < current_date - $1::int", [KEEP_DAYS]);
   const [days, freq, tot, secs] = await Promise.all([
     q("SELECT to_char(day, 'YYYY-MM-DD') AS d, count(*) AS v, count(*) FILTER (WHERE is_new) AS n FROM daily WHERE day >= current_date - 89 GROUP BY day ORDER BY day"),
     q("SELECT LEAST(days, 5) AS k, count(*) AS c FROM visitors GROUP BY 1 ORDER BY 1"),
@@ -41,13 +48,15 @@ async function stats(h) {
     q("SELECT section, sum(hits) AS hits FROM sections WHERE day >= current_date - 29 GROUP BY section ORDER BY 2 DESC")
   ]);
   const t = tot[0] || {};
-  return json({
+  cache = {
     ok: true,
     days: days.map(r => ({ d: r.d, v: num(r.v), n: num(r.n) })),
     freq: freq.map(r => ({ k: num(r.k), c: num(r.c) })),
     totals: { visitors: num(t.visitors), visits: num(t.visits), returning: num(t.returning) },
     sections: secs.map(r => ({ section: r.section, hits: num(r.hits) }))
-  }, 200, { ...h, "Cache-Control": "public, max-age=60" });
+  };
+  cacheAt = Date.now();
+  return json(cache, 200, { ...h, "Cache-Control": "public, max-age=60" });
 }
 
 export default {
