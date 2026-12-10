@@ -4,7 +4,7 @@ const Term = (() => {
     "about.txt": "Max Uland. Founder, Maxxed Technical Systems.\nI build and lead complex software: games, SaaS, AI agents, fintech.\nType 'learn' to start the lessons, 'projects' to see my work, 'play' for games.\n",
     "projects": {
       "kheldra.md": "Kheldra: an original persistent browser MMORPG, playable in pre-alpha.\nhttps://kheldra.com\n",
-      "baylineup.md": "BayLineUp: SaaS where local businesses run operations and connect.\nhttps://baylineup.com\n",
+      "baylineup.md": "BayLineUp: bay assignment and technician dispatch software for tire and auto shops.\nhttps://baylineup.com\n",
       "maxxed-ai.md": "Maxxed AI: prompt -> scope -> assign -> code -> review -> PR -> merge (human approves the merge).\nSee the README for what is working and what is planned.\n",
       "open-faldon.md": "Open Faldon: https://open-faldon.org\n"
     },

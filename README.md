@@ -1,7 +1,7 @@
 <h1 align="center">Max Uland</h1>
 <p align="center">Technical founder and software architect. AI systems, SaaS, fintech, multiplayer games. I turn complex ideas into working software.</p>
 <p align="center"><a href="https://www.linkedin.com/in/maxuland/">LinkedIn</a> · <a href="https://maxuland.com">maxuland.com</a> · <a href="https://maxuland.com/contact/">Contact</a> · <a href="https://maxuland.com/resume/">Resume</a> · <a href="https://go2max.github.io/go2max/"><b>Try the terminal</b></a><br>
-Founder, Maxxed Technical Systems. Sacramento, CA. Open to part-time roles and retainer work.</p>
+Founder, Maxxed Technical Systems. Main product: <a href="https://baylineup.com">BayLineUp</a>, bay assignment software for tire and auto shops. Sacramento, CA. Open to part-time roles and retainer work.</p>
 
 <p align="center"><img src="assets/terminal.svg" alt="Terminal: whoami, projects, stack" width="820"></p>
 
@@ -24,10 +24,21 @@ Message me on [LinkedIn](https://www.linkedin.com/in/maxuland/) or use the [cont
 
 | Project | What it is | Status |
 | --- | --- | --- |
+| [BayLineUp](https://baylineup.com) | Bay assignment and technician dispatch software for tire and auto shops. Live board of vehicles, bays, technicians and job history | Live, from $49/month per location |
 | Maxxed AI | Agent workflow from prompt to reviewed pull request | Workflow working; wider autonomy planned |
-| [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | Live |
 | [Open Faldon v2](https://open-faldon.org) | MMORPG project | See the site |
 | [Kheldra](https://kheldra.com) | Persistent browser MMORPG: game server, world, tools | Pre-alpha, playable |
+
+### BayLineUp
+
+My main product, on the market now. Bay assignment and technician dispatch software for tire and auto shops: one live board for the front counter, managers and technicians, showing vehicles, bays, technician status and job state, with a saved history of what actually happened each day.
+
+- Assign work to a technician or bay by drag and drop, with permission-aware job recommendations
+- Technician status: ready, active, on lunch, out, unavailable
+- Job history and shop analytics from assignments and completions saved to a database
+- Free demo shop with fictional data, no signup. From $49/month per location.
+
+I do not publish user or customer counts. [baylineup.com](https://baylineup.com)
 
 ### Maxxed AI
 
@@ -41,6 +52,8 @@ I build development agents that work on real projects, not a chatbot or autocomp
 
 The plugins are released under GPL-2.0-or-later with tests and documentation. Each README says the code is AI-generated and should be tried on a staging site first.
 
+About the commit history: the Maxxed AI workflow wrote this code. At my direction, Claude Code uploaded it to GitHub, so the commits in these five repositories are attributed to Claude, not to Maxxed AI or to me.
+
 | Plugin | What it does |
 | --- | --- |
 | [WordPress Role Auditor](https://github.com/go2max/wordpress-role-auditor-lite) | Lists roles, flags sensitive capabilities, labels accounts worth reviewing |
@@ -48,17 +61,6 @@ The plugins are released under GPL-2.0-or-later with tests and documentation. Ea
 | [Duplicate Media Finder](https://github.com/go2max/duplicate-media-finder-lite) | Finds byte-identical media files and writes a review-only plan |
 | [Broken Shortcode Finder](https://github.com/go2max/broken-shortcode-finder-lite) | Finds leftover or malformed shortcodes in posts |
 | [Accessibility Task Tracker](https://github.com/go2max/accessibility-task-tracker-lite) | Tracks accessibility fixes inside WordPress |
-
-### BayLineUp
-
-Business software built around standard operating procedures and day-to-day operations. Businesses connect through shared features, such as sale boards, instead of working in isolation.
-
-- Business onboarding and business data management
-- Email automation and AI-assisted workflows
-- Contact acquisition and enrichment, with source validation
-- An email agent for business outreach with safeguards: contact-quality checks, deduplication, suppression, bounce handling and sending limits
-
-I do not publish user or customer counts. [baylineup.com](https://baylineup.com)
 
 ## How I work
 
