@@ -115,4 +115,4 @@ The hard problem is the world architecture: coordinating map geography, NPCs, mo
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/maxuland/) or the [contact form](https://maxuland.com/contact/). Open to part-time roles and retainer projects.
+[LinkedIn](https://www.linkedin.com/in/maxuland/), the [contact form](https://maxuland.com/contact/), or [Max.uland1337@gmail.com](mailto:Max.uland1337@gmail.com). Open to part-time roles and retainer projects.
