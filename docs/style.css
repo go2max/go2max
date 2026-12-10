@@ -121,3 +121,6 @@ footer p{margin:0 0 8px}
   .hire{margin-left:0}
   .about,footer{padding-left:10px;padding-right:10px}
 }
+
+.lessons{columns:2;column-gap:2rem;padding-left:1.4rem;margin:.5rem 0 1rem}.lessons li{margin:.15rem 0;break-inside:avoid}@media(max-width:600px){.lessons{columns:1}}
+.about h1{font-size:1.15rem;margin:0 0 .6rem}
