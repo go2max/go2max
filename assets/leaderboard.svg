@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="820" height="230" viewBox="0 0 820 230" font-family="'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace">
 <rect width="820" height="230" rx="10" fill="#0d1117" stroke="#30363d"/>
 <text x="22" y="32" font-size="15"><tspan fill="#3fb950">max@maxxed</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#d29922">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e6edf3">cat guestbook.log</tspan></text>
-<text x="22" y="58" font-size="13" fill="#8b949e">2 signatures · 1 player · 1 check-in · 1 visitor · 0 anonymous visitors</text>
+<text x="22" y="58" font-size="13" fill="#8b949e">2 signatures · 1 player · 1 check-in · 1 visitor · 3 anonymous visitors</text>
 <text x="22" y="92" font-size="13" fill="#3fb950" font-weight="bold">Hack the Mainframe</text>
 <text x="22" y="116" font-size="12" fill="#e6edf3">1. go2max <tspan fill="#d29922">55</tspan></text>
 <text x="186" y="92" font-size="13" fill="#3fb950" font-weight="bold">Snake</text>
