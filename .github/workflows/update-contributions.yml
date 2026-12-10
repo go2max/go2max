@@ -1,7 +1,8 @@
 name: Update contribution count
 on:
   schedule:
-    - cron: "17 6 * * *"
+    - cron: "43 6 * * *"
+    - cron: "43 18 * * *"
   workflow_dispatch:
 permissions:
   contents: write
@@ -20,9 +21,10 @@ jobs:
           if [ -z "$count" ]; then echo "count not found; leaving README unchanged"; exit 0; fi
           curx=$((22 + ${#count} * 34 + 8))
           sed "s/{{COUNT}}/${count}/;s/{{CURX}}/${curx}/" assets/stats.template.svg > assets/stats.svg
+          sed -i -E "s#assets/stats\.svg(\?v=[0-9]*)?#assets/stats.svg?v=${count//,/}#" README.md
       - name: Commit if changed
         run: |
-          git diff --quiet -- assets/stats.svg && exit 0
+          git diff --quiet -- assets/stats.svg README.md && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -a -m "Update contribution count"
