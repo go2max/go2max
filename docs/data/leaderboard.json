@@ -1,12 +1,18 @@
 {
- "plays": 1,
+ "plays": 2,
  "players": [
   "go2max"
  ],
  "games": {
   "hack": {
-   "plays": 0,
-   "top": []
+   "plays": 1,
+   "top": [
+    {
+     "handle": "go2max",
+     "score": 55,
+     "date": "2026-12-10"
+    }
+   ]
   },
   "snake": {
    "plays": 0,
