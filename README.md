@@ -25,7 +25,7 @@ Message me on [LinkedIn](https://www.linkedin.com/in/maxuland/) or use the [cont
 | Project | What it is | Status |
 | --- | --- | --- |
 | Maxxed AI | Agent workflow from prompt to reviewed pull request | Workflow working; wider autonomy planned |
-| [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | In development |
+| [BayLineUp](https://baylineup.com) | SOP and operations software for businesses, with network features such as sale boards | Live |
 | [Open Faldon v2](https://open-faldon.org) | MMORPG project | See the site |
 | [Kheldra](https://kheldra.com) | Persistent browser MMORPG: game server, world, tools | Pre-alpha, playable |
 
