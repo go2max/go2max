@@ -1,8 +1,8 @@
 name: Update contribution count
 on:
   schedule:
-    - cron: "43 6 * * *"
-    - cron: "43 18 * * *"
+    - cron: "13 */3 * * *"
+    - cron: "41 1,7,13,19 * * *"
   workflow_dispatch:
 permissions:
   contents: write
