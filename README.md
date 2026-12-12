@@ -39,11 +39,13 @@ A new persistent MMORPG in the browser. Server-authoritative world, spawning, co
 </tr>
 </table>
 
+<p align="center"><sub>Also built: <a href="https://caelvyr.techmaxxed.com">Caelvyr Institute</a>, an AI-first career and leadership program · <a href="https://techmaxxed.com">techmaxxed.com</a>, apps and WordPress plugins</sub></p>
+
 <a href="https://go2max.github.io/go2max/"><img src="assets/terminal.svg" alt="Terminal: whoami, projects, stack. Click to open the interactive terminal" width="100%"></a>
 
 ## Work with me
 
-Founder of Maxxed Technical Systems, Sacramento, CA. I take **part-time roles and retainer projects** (about 10 hrs/week):
+Founder of [Maxxed Technical Systems](https://techmaxxed.com), Sacramento, CA. I take **part-time roles and retainer projects** (about 10 hrs/week):
 
 - **Architecture and backend**: data models, APIs, queues, deploys and rollback for products that have to stay up.
 - **AI agent workflows**: task to reviewed pull request, with a human on the merge button.
