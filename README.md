@@ -39,7 +39,7 @@ A new persistent MMORPG in the browser. Server-authoritative world, spawning, co
 </tr>
 </table>
 
-<p align="center"><sub>Also built: <a href="https://caelvyr.techmaxxed.com">Caelvyr Institute</a>, an AI-first career and leadership program · <a href="https://techmaxxed.com">techmaxxed.com</a>, apps and WordPress plugins</sub></p>
+<p align="center"><sub>Also built: <a href="https://techmaxxed.com">techmaxxed.com</a>, apps and WordPress plugins</sub></p>
 
 <a href="https://go2max.github.io/go2max/"><img src="assets/terminal.svg" alt="Terminal: whoami, projects, stack. Click to open the interactive terminal" width="100%"></a>
 
