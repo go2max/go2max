@@ -10,26 +10,31 @@
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://baylineup.com"><img src="assets/baylineup.jpg" alt="BayLineUp assignment board: active jobs, lunch queue, technicians ready for work"></a>
 <h3><a href="https://baylineup.com">BayLineUp</a></h3>
 Live bay and technician dispatch for tire and auto shops. One real-time board for the counter, managers and techs.
-<br><br><b>Live</b> · from $49/mo per location<br>
-<a href="https://demo.baylineup.com/api/auth/demo-start">Try the demo, no signup →</a>
+<br><br><b>Live</b> · from $49/mo per location · <a href="https://demo.baylineup.com/api/auth/demo-start">Try the demo, no signup →</a>
 </td>
-<td width="33%" valign="top">
-<a href="https://kheldra.com"><img src="assets/kheldra-card.jpg" alt="Kheldra world art: a walled town beside open wilderness"></a>
-<h3><a href="https://kheldra.com">Kheldra</a></h3>
-A persistent MMORPG in the browser. Server-authoritative world, spawning, combat, quests, housing, guilds and world-building tools.
-<br><br><b>Playable pre-alpha</b> · <a href="https://kheldra.com/site/patch-notes.html">patch notes</a><br>
-<a href="https://play.kheldra.com/play">Play now →</a>
-</td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <img src="assets/maxxed-ai.jpg" alt="Maxxed AI flow: prompt, scope, assign, code, review, pull request, waiting on a human to merge">
 <h3>Maxxed AI</h3>
 Development agents that take a written task to a reviewed pull request. Nothing merges without a human.
-<br><br><b>Working</b> · prompt to PR<br>
-<a href="#open-source">See the output ↓</a>
+<br><br><b>Working</b> · prompt to PR · <a href="#open-source">See the output ↓</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://openfaldon.techmaxxed.com"><img src="assets/openfaldon-card.jpg" alt="Open Faldon: isometric pixel-art forest and river"></a>
+<h3><a href="https://openfaldon.techmaxxed.com">Open Faldon v2</a></h3>
+The more established of my two MMORPGs, with more players than Kheldra. A browser client with a live main server, a v2 test server and an offline demo.
+<br><br><b>Live server</b> · <a href="https://openfaldon.techmaxxed.com">Play in the browser →</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://kheldra.com"><img src="assets/kheldra-card.jpg" alt="Kheldra world art: a walled town beside open wilderness"></a>
+<h3><a href="https://kheldra.com">Kheldra</a></h3>
+A new persistent MMORPG in the browser. Server-authoritative world, spawning, combat, quests, housing, guilds and world-building tools.
+<br><br><b>Playable pre-alpha</b> · <a href="https://kheldra.com/site/patch-notes.html">patch notes</a> · <a href="https://play.kheldra.com/play">Play now →</a>
 </td>
 </tr>
 </table>
@@ -42,7 +47,7 @@ Founder of Maxxed Technical Systems, Sacramento, CA. I take **part-time roles an
 
 - **Architecture and backend**: data models, APIs, queues, deploys and rollback for products that have to stay up.
 - **AI agent workflows**: task to reviewed pull request, with a human on the merge button.
-- **Multiplayer game servers**: persistent worlds, server authority, tooling.
+- **Multiplayer game servers**: persistent worlds, server authority, tooling. Two MMORPGs live in the browser.
 
 **[Get in touch →](https://maxuland.com/contact/)**
 
