@@ -53,7 +53,7 @@ Founder of [Maxxed Technical Systems](https://techmaxxed.com), Sacramento, CA. I
 
 > Max built my website, [bunchsigning.com](https://bunchsigning.com), from the ground up and I couldn't be happier with how it turned out. He took the time to understand my business and what I wanted to accomplish with my website. He handled everything from the design and branding to making sure the website was easy to navigate, mobile-friendly, and optimized for search engines. His creativity, technical knowledge, and attention to detail really show in his work. I would highly recommend Max to anyone looking to build a professional website for their business.
 >
-> — **Abigail Bunch**, Owner of A. Bunch Signing Services
+> — **Abigail Bunch**, Owner of A. Bunch Mobile Notary
 
 **[Get in touch →](https://maxuland.com/contact/)**
 
