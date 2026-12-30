@@ -37,6 +37,17 @@ A new persistent MMORPG in the browser. Server-authoritative world, spawning, co
 <br><br><b>Playable pre-alpha</b> · <a href="https://kheldra.com/site/patch-notes.html">patch notes</a> · <a href="https://play.kheldra.com/play">Play now →</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://go2max.github.io/retromaxxed/"><img src="assets/retromaxxed.jpg" alt="RetroMaxxed on its sample card: duplicate games grouped by console, with a suggested copy to keep in each group"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/go2max/retromaxxed">RetroMaxxed</a></h3>
+A free, open-source desktop app for the SD cards in small retro handhelds. It backs up your saves, finds duplicate games and lists what needs fixing, with no command line.
+<br><br>Built and tested on a Tekko, an R36S clone. The R36S and R36H should work but haven't been tried yet, so testers are welcome.
+<br><br><b>Free</b> · Mac, Windows and Linux · <a href="https://go2max.github.io/retromaxxed/">Read the guide</a> · <a href="https://github.com/go2max/retromaxxed/releases">Download →</a>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>Also built: <a href="https://techmaxxed.com">techmaxxed.com</a>, <a href="https://bunchsigning.com">bunchsigning.com</a> (client site), apps and WordPress plugins</sub></p>
