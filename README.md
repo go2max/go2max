@@ -48,6 +48,17 @@ A free, open-source desktop app for the SD cards in small retro handhelds. It ba
 <br><br><b>Version 1.0</b> · Free · Mac, Windows and Linux · <a href="https://github.com/go2max/retromaxxed">See the code</a> · <a href="https://retromaxxed.com">Visit retromaxxed.com →</a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://embermaxxed.com"><img src="assets/embermaxxed.jpg" alt="EmberMaxxed on floor 3 of the Tower of Trials: the hero facing a zombie and a goblin"></a>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://embermaxxed.com">EmberMaxxed</a></h3>
+A free, open-source action RPG for retro handhelds and PC, built on <a href="https://flarerpg.org">Flare</a>. It adds professions, new classes, a 50-floor tower and random loot.
+<br><br>Art by the Flare artists, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Not an official Flare project.
+<br><br><b>Early work in progress</b> · no release yet · <a href="https://github.com/go2max/embermaxxed">See the code</a> · <a href="https://embermaxxed.com">Visit embermaxxed.com →</a>
+</td>
+</tr>
 </table>
 
 <p align="center"><sub>Also built: <a href="https://techmaxxed.com">techmaxxed.com</a>, <a href="https://bunchsigning.com">bunchsigning.com</a> (client site), apps and WordPress plugins</sub></p>

@@ -6,6 +6,7 @@ const Term = (() => {
       "kheldra.md": "Kheldra: an original persistent browser MMORPG, playable in pre-alpha.\nhttps://kheldra.com\n",
       "baylineup.md": "BayLineUp: bay assignment and technician dispatch software for tire and auto shops.\nhttps://baylineup.com\n",
       "retromaxxed.md": "RetroMaxxed: a free, open-source desktop app for the SD cards in small retro handhelds.\nhttps://retromaxxed.com\nhttps://github.com/go2max/retromaxxed\n",
+      "embermaxxed.md": "EmberMaxxed: a free, open-source action RPG for retro handhelds and PC, built on Flare. Early work in progress.\nhttps://embermaxxed.com\nhttps://github.com/go2max/embermaxxed\n",
       "maxxed-ai.md": "Maxxed AI: prompt -> scope -> assign -> code -> review -> PR -> merge (human approves the merge).\nSee the README for what is working and what is planned.\n",
       "open-faldon.md": "Open Faldon: https://open-faldon.org\n"
     },
@@ -115,7 +116,7 @@ const Term = (() => {
       return M[args[0]];
     },
     neofetch: () => "  max@maxxed\n  ----------\n  role:    founder, Maxxed Technical Systems\n  writes:  SQL C Java JavaScript Python\n  builds:  games, SaaS, AI agents\n  shell:   guest-sh (virtual)\n  mission: pass on what I know",
-    projects: () => "kheldra      https://kheldra.com\nbaylineup    https://baylineup.com\nopen-faldon  https://open-faldon.org\nretromaxxed  https://retromaxxed.com\nmaxxed-ai    (see README)\n\ncat projects/kheldra.md   for more",
+    projects: () => "kheldra      https://kheldra.com\nbaylineup    https://baylineup.com\nopen-faldon  https://open-faldon.org\nretromaxxed  https://retromaxxed.com\nembermaxxed  https://embermaxxed.com\nmaxxed-ai    (see README)\n\ncat projects/kheldra.md   for more",
     learn(args) {
       if (!args[0]) return "LESSONS\n" + LESSONS.map((l, i) => `  ${i + 1}. ${l[0]}`).join("\n") + "\n\nstart with: learn 1";
       const n = parseInt(args[0], 10); if (!(n >= 1 && n <= LESSONS.length)) throw `no lesson ${args[0]}. try: learn`;
